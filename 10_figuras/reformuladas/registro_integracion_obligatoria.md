@@ -1,0 +1,17 @@
+# Registro de integración obligatoria de figuras V2
+
+| ID provisional | Figura | Apartado | Estado |
+|---|---|---|---|
+| MT01 | Dimensiones analíticas del cubo de la democracia | 2.2.2 | Recreación y archivo pendientes |
+| MT02 | Cadena analítica de incidencia ciudadana | 2.2.2 | Recreación y archivo pendientes |
+| MT03 | Participación ciudadana en el ciclo de políticas públicas | 2.2.3 | Recreación y archivo pendientes |
+| MT04 | Modelo de articulación teórica | 2.2.4 | Recreación y archivo pendientes |
+| MC01 | Delimitación conceptual de los mecanismos estudiados | 2.3.2 | SVG guardado e insertado |
+| MC03 | Modelo conceptual de incidencia efectiva | 2.3.3 | Recreación y archivo pendientes |
+| MC02 | Interrelación de factores jurídicos, institucionales y sociales | 2.3.4 | SVG guardado e insertado |
+| CT01 | Contextualización territorial del estudio comparado | 2.4.4 | Recreación y archivo pendientes |
+| MJ01 | Estructura normativa de la investigación | 2.5.5 | Recreación y archivo pendientes |
+| MJ02 | Cotejo jurídico histórico (132/140) | 2.5.7 | Figura histórica 04.svg disponible; integración de versión V2 pendiente |
+| MJ03 | Articulación jurídica con los objetivos reformulados | 2.5.8 | Recreación y archivo pendientes |
+
+Inventario inicial de las figuras visibles de la reformulación. Todas son de inclusión obligatoria por instrucción del usuario. No confundir con tarjetas de estado de ejecución. Conservar también el archivo histórico de figuras V1; su adaptación e integración se revisará sin descartar figuras de la reformulación. No marcar como integrada una figura solo por estar inventariada. Numeración definitiva por orden de aparición. Revisar visualmente y corregir errores antes de exportar.
