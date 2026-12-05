@@ -20,3 +20,8 @@ Orientaciones institucionales y territoriales, junto con recomendaciones para la
 ## Revisión de coherencia interna
 
 Primera auditoría editorial de fundamentación, objetivos, metodología, resultados y cierre: [revisión de coherencia interna](revision_coherencia_interna.md). Registra hallazgos, ajustes realizados y orden de revisión. La encuesta comunal permanece diferida por acuerdo con el tutor.
+
+
+## Auditoría del objetivo específico 1
+
+Primera revisión de coherencia, alcance, matrices, cifras, límites de evidencia y figuras históricas: [revisión OE1](revision_OE1.md). Se identifican las fortalezas, riesgos de interpretación y cotejos pendientes antes de congelar el capítulo.
