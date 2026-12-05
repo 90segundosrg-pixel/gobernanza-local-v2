@@ -1,0 +1,3 @@
+# Población y muestra: asuntos que requieren verificación
+
+La población de interés para la nueva encuesta está conformada por personas que integraron juntas de acción comunal en Cúcuta o Los Patios durante 2020–2024. Aún no se dispone de un marco muestral cotejado ni de su tamaño, por lo que no se declara muestra, margen de error ni representatividad. Se definirán criterios de inclusión, distribución municipal y territorial, selección, recusación y tratamiento de no respuestas. La variedad de roles directivos y afiliados deberá reflejarse en el diseño sin presentar cuotas arbitrarias como probabilidad conocida de inclusión.

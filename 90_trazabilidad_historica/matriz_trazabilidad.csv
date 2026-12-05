@@ -1,0 +1,7 @@
+origen,destino,estado,observacion
+"INFORME_FINAL/DOCUMENTO_MAESTRO_INVESTIGACION.md §6","02_marco_referencial/05_marco_juridico_jurisprudencial/README.md",referenciado,marco jurídico transversal
+"INFORME_FINAL/anexos/Anexo_D_matriz_estandares_juridicos_OE1.md","09_anexos/Anexo_D_historico.md",copia histórica,parcial
+"INFORME_FINAL/00_consolidacion_maestra/31_resultados_definitivos_OE2.md","04_resultados_OE1/fuente_historica_OE2.md",copia histórica,adaptación pendiente
+"07_objetivo_especifico_3/07_resultados/estadistica_descriptiva_OE3.md","05_resultados_OE2/estadistica_historica_sin_imagenes.md",agregado,imágenes por migrar
+"08_objetivo_especifico_4/02_resultados/resultados_definitivos_OE4.md","06_resultados_OE3/fuente_historica_OE4.md",copia histórica,alternativas por revisar
+"INFORME_FINAL/figuras/01.svg a 21.svg","10_figuras/historicas",pendiente,renumeración final pendiente

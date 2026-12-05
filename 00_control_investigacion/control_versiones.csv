@@ -1,0 +1,10 @@
+ruta,version,estado,observacion
+README.md,V2.0,publicado,guía de navegación
+00_control_investigacion/PLAN_MAESTRO.md,V2.0,borrador rector,validación tutor pendiente
+01_fundamentacion/fundamentacion.md,V2.0,borrador,pregunta y objetivo general propuestos
+03_diseno_metodologico/metodologia.md,V2.0,borrador,muestreo y encuesta pendientes
+03_diseno_metodologico/instrumentos/encuesta_comunales/instrumento.md,V2.0,no aplicada,validación y piloto pendientes
+04_resultados_OE1/fuente_historica_OE2.md,ORIGEN,copia histórica,requiere adaptación narrativa
+05_resultados_OE2/estadistica_historica_sin_imagenes.md,ORIGEN,agregados de fuente histórica,requiere cotejo integral
+06_resultados_OE3/fuente_historica_OE4.md,ORIGEN,copia histórica,recomendaciones no adoptadas
+09_anexos/Anexo_D_historico.md,ORIGEN,copia histórica,reconstrucción parcial

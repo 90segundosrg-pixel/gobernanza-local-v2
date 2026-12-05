@@ -1,0 +1,3 @@
+# Directrices editoriales
+
+La escritura de GOBERNANZA LOCAL V2 debe explicar las dinámicas participativas de Cúcuta y Los Patios desde una voz académica cercana, contextual, crítica y rigurosa. Priorizar desarrollo argumental, no la enumeración de matrices. Integrar antecedente, situación territorial, evidencia, interpretación, contraste jurídico-teórico e implicación. No convertir la ausencia de documentos en ausencia de actividad ni la opinión de encuestados en incidencia demostrada. Las unidades, períodos, denominadores y niveles de prueba se deben mencionar cuando sean relevantes. Los hallazgos ocuparán el cuerpo del informe antes de limitaciones y conclusiones. La bibliografía se normalizará en APA 7 mediante cotejo, sin rellenar datos faltantes.
