@@ -89,7 +89,7 @@ La secuencia general es coherente: marco jurídico transversal, metodología, re
 
 ## 4. Orden recomendado para continuar la revisión
 
-1. Resolver con precisión el alcance de «implementación» frente a las fuentes disponibles.
+1. **Completado:** delimitar la dimensión de implementación al seguimiento documentado, sin evaluación integral de ejecución o impacto.
 2. Revisar la correspondencia entre pregunta, objetivo general y tres objetivos específicos; someter cualquier cambio de verbo al tutor.
 3. Auditar el OE1: denominadores, matrices, localizadores, figuras y afirmaciones de trazabilidad.
 4. Auditar el OE2: corpus, codificación, consistencia de frecuencias y alcance de los testimonios.
@@ -100,5 +100,5 @@ La secuencia general es coherente: marco jurídico transversal, metodología, re
 
 ## 5. Criterio de cierre de esta revisión
 
-Esta primera pasada no cambia los objetivos ni el título, porque cualquier ajuste de alcance debe ser acordado con el tutor. La encuesta permanece pendiente conforme al acuerdo y no se reabre como tarea de aplicación. La siguiente revisión debe comenzar por el alcance de formulación e implementación y continuar con una auditoría detallada del OE1.
+Esta primera pasada no cambia los objetivos ni el título, porque cualquier ajuste de alcance debe ser acordado con el tutor. La encuesta permanece pendiente conforme al acuerdo y no se reabre como tarea de aplicación. La delimitación de formulación e implementación ya quedó incorporada. La siguiente revisión debe comenzar con la auditoría detallada del OE1.
 

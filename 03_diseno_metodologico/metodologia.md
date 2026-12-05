@@ -12,7 +12,7 @@ Se conserva el estudio de caso comparado de Cúcuta y Los Patios (§7.2 del ante
 
 El horizonte temporal es 2020–2024. El núcleo documental histórico se concentra en la formulación de los planes 2020–2023 y las actuaciones de seguimiento pertinentes. El material del ciclo 2024–2027 se identifica separadamente conforme a los criterios históricos. La fecha del documento no equivale necesariamente a la fecha de la actuación.
 
-El título y la pregunta incluyen formulación e implementación, mientras el numeral 7.8 original excluye participación en implementación y evaluación más allá de la formulación. Se propone resolver esta tensión delimitando el estudio de implementación al seguimiento documentado vinculado con las actuaciones examinadas, sin evaluar integralmente la ejecución de políticas ni su impacto. Esta propuesta requiere aprobación del tutor; no modifica unilateralmente el objeto de investigación.
+Se conserva el título y la pregunta de investigación, que comprenden la formulación e implementación de políticas públicas. Para asegurar correspondencia entre el objeto y la evidencia disponible, la dimensión de formulación se examina mediante los procesos participativos relacionados con los planes de desarrollo y los mecanismos estudiados; la dimensión de implementación se delimita a las actuaciones de seguimiento, tratamiento institucional de aportes y trazabilidad que estén efectivamente documentadas en el corpus. Esta delimitación no equivale a una evaluación integral de la ejecución de las políticas, de sus resultados o de sus impactos. Tampoco supone que la falta de un registro demuestre que una actuación no ocurrió. El análisis se circunscribe a lo que las fuentes permiten reconstruir y distingue entre actuaciones acreditadas, coincidencias temáticas, atribuciones institucionales y vacíos documentales.
 
 ## 3.3. Unidades de análisis, población y selección
 
@@ -24,7 +24,7 @@ Se ha delimitado como población potencial a integrantes adultos de juntas de ac
 
 ## 3.4. Técnicas e instrumentos
 
-Se conserva la numeración de las cuatro técnicas originales y se incorpora una quinta. La técnica jurídica deja de responder a un objetivo independiente y opera transversalmente.
+Se conserva la numeración histórica de las técnicas. La revisión jurídico-normativa deja de responder a un objetivo independiente y opera transversalmente. La encuesta a comunales se conserva como instrumento diseñado y diferido por acuerdo con el tutor, no como técnica ejecutada en esta investigación.
 
 ### 3.4.1. Técnica 1. Análisis documental
 
@@ -103,4 +103,4 @@ Se conserva como anexo de trabajo un cuestionario de 22 preguntas, con filtros d
 
 ## Control editorial
 
-Fuente directamente consultada: anteproyecto, numerales 7.1–7.8; borrador metodológico V2 anterior. Se mantiene la estructura original de técnicas y fases, incorporando la encuesta como técnica 5. Pendientes de revisión metodológica: aprobación de la delimitación del término implementación; cotejo de la correspondencia entre objetivos, fuentes y resultados; verificación de la ejecución histórica de entrevistas y grupo focal. La encuesta T5 permanece diferida por acuerdo con el tutor y no es una tarea de aplicación para esta versión. Matrices de coherencia y operacionalización actualizadas en 3.8; validación del instrumento pendiente.
+Fuente directamente consultada: anteproyecto, numerales 7.1–7.8; borrador metodológico V2 anterior. Se mantiene la estructura original de técnicas y fases, incorporando la encuesta como técnica 5. Pendientes de revisión metodológica: cotejo de la correspondencia entre objetivos, fuentes y resultados; verificación de la ejecución histórica de entrevistas y grupo focal. La delimitación del término implementación quedó incorporada como criterio metodológico aprobado por el usuario para esta versión; cualquier modificación posterior se consultará con el tutor. La encuesta T5 permanece diferida por acuerdo con el tutor y no es una tarea de aplicación para esta versión. Matrices de coherencia y operacionalización actualizadas en 3.8; validación del instrumento pendiente.
