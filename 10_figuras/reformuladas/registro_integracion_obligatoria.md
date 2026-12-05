@@ -16,3 +16,16 @@
 | MD01 | Articulación de objetivos, estrategias y productos metodológicos | 3.8 | SVG guardado e insertado |
 
 Inventario inicial de las figuras visibles de la reformulación. Todas son de inclusión obligatoria por instrucción del usuario. No confundir con tarjetas de estado de ejecución. Conservar también el archivo histórico de figuras V1; su adaptación e integración se revisará sin descartar figuras de la reformulación. No marcar como integrada una figura solo por estar inventariada. Numeración definitiva por orden de aparición. Revisar visualmente y corregir errores antes de exportar.
+
+
+## Figuras históricas incorporadas al capítulo 4
+
+| ID | Figura | Apartado | Estado |
+|---|---|---|---|
+| H06 | Registros de formulación por municipio | 4.3 | SVG existente verificado e insertado; revisión visual pendiente |
+| H07 | Relación de registros PDM con la decisión | 4.3 | SVG existente verificado e insertado; revisión visual pendiente |
+| H08 | Estados de cotejo del concepto CTP Cúcuta | 4.4 | SVG existente verificado e insertado; revisión visual pendiente |
+| H09 | Registros de veedurías por municipio y período | 4.5 | SVG existente verificado e insertado; revisión visual pendiente |
+| H10 | Orientación sectorial de veedurías de Cúcuta | 4.5 | SVG existente verificado e insertado; revisión visual pendiente |
+| H11 | Correspondencia temática de veedurías de Los Patios | 4.5 | SVG existente verificado e insertado; revisión visual pendiente |
+| H05 | Autoridad participativa según diseño jurídico | 4.7 | SVG existente verificado e insertado; revisión visual pendiente |
