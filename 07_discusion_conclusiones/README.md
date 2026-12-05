@@ -15,3 +15,8 @@ Desarrollo de las conclusiones correspondientes a los tres objetivos reformulado
 ## Capítulo 9 — Recomendaciones
 
 Orientaciones institucionales y territoriales, junto con recomendaciones para la continuidad de la investigación: [recomendaciones.md](recomendaciones.md). Se articulan con las ocho alternativas del objetivo específico 3 y no se presentan como decisiones adoptadas.
+
+
+## Revisión de coherencia interna
+
+Primera auditoría editorial de fundamentación, objetivos, metodología, resultados y cierre: [revisión de coherencia interna](revision_coherencia_interna.md). Registra hallazgos, ajustes realizados y orden de revisión. La encuesta comunal permanece diferida por acuerdo con el tutor.
