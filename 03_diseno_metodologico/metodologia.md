@@ -107,6 +107,10 @@ La revisión detecta cobertura parcial del conocimiento jurídico, coordinación
 
 Matrices completas: [coherencia](matriz_coherencia.csv) y [operacionalización](matriz_operacionalizacion.csv).
 
+## 3.9. Población y muestra
+
+La selección distingue el componente testimonial previsto originalmente de la nueva encuesta a integrantes de JAC. Se propone selección intencional por criterio y diversidad territorial, sin establecer tamaño definitivo hasta identificar el marco accesible. El desarrollo completo, los criterios originales de selección y los controles de cobertura se incorporarán como parte de este apartado en la consolidación final: [Población y muestra](poblacion_muestra.md).
+
 ## Control editorial
 
 Fuente directamente consultada: anteproyecto, numerales 7.1–7.8; borrador metodológico V2 anterior. Se mantiene la estructura original de técnicas y fases, incorporando la encuesta como técnica 5. Pendientes: aprobación de la delimitación de implementación, validación del enfoque con apoyo descriptivo, determinación de población y muestra, revisión de instrumentos y comprobación de ejecución histórica. Matrices de coherencia y operacionalización actualizadas en 3.8; validación del instrumento pendiente.
