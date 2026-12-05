@@ -1,14 +1,3 @@
-# Procedencia y correspondencia
+# Correspondencia entre investigación original y reformulación
 
-Repositorio original (no modificar): https://github.com/90segundosrg-pixel/investigacion-gobernanza-
-
-| Original | Destino V2 |
-|---|---|
-| OE1 jurídico | 02_marco_referencial/05_marco_juridico_jurisprudencial |
-| OE2 funcionamiento | 04_resultados_OE1 |
-| OE3 factores | 05_resultados_OE2 |
-| OE4 recomendaciones | 06_resultados_OE3 |
-| Anexo D parcial | 09_anexos |
-| 21 figuras | 10_figuras/historicas |
-
-Una copia histórica acredita conservación documental, no reformulación completa. Mantener identificadores y fuentes en [matriz de trazabilidad](matriz_trazabilidad.csv).
+[Repositorio original](https://github.com/90segundosrg-pixel/investigacion-gobernanza-) conservado sin modificaciones. El OE1 jurídico histórico se traslada a fundamentación; OE2 histórico → OE1 V2; OE3 histórico → OE2 V2; OE4 histórico → OE3 V2. Ya se recuperaron capítulos documentales históricos OE2 y OE4, matriz jurídica D parcial, estadística OE3 agregada, matriz comparativa OE2, matrices priorización e indicadores OE4 y **21 SVG históricos**. Sus análisis deben reescribirse y cotejarse antes de presentarlos como resultados V2. Las matrices de testimonios individuales y las respuestas identificables **no se migran a un repositorio público**. Para cada fuente mantener referencia a su ruta histórica.
