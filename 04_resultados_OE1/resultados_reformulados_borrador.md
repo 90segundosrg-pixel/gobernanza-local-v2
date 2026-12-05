@@ -269,7 +269,7 @@ Se recuperan 14 correspondencias con indicadores/productos y 17 programáticas; 
 | 2024 complementario | 28 | 13 |
 | Total | 61 | 76 |
 
-Nota. Cierres 25 y 27. Cúcuta tenía 11 filas originales en 2022. Los bloques ajustados de Los Patios son 5, 22, 21, 15 y 13, respectivamente. Se usa la fecha impresa para esta tabla, sin eliminar las discordancias. Cero indica ausencia de filas en el registro, no ausencia de organizaciones activas.
+Nota. Cierres 25 y 27. Para Los Patios se conservan dos variables del Oficio 1035: fecha impresa (6, 25, 17, 15 y 13) y bloque institucional ajustado (5, 22, 21, 15 y 13). Ambas suman 76; las diferencias entre años se mantienen como discordancias de la fuente y no se resuelven por inferencia. Cúcuta tenía 11 filas originales en 2022, de las cuales una se excluyó del conteo depurado. Cero indica ausencia de filas en el registro, no ausencia de organizaciones activas.
 
 Las cifras describen registros administrativos con tratamientos de depuración distintos. No constituyen un censo de organizaciones únicas ni permiten comparar tasas de actividad. La diferencia entre los cotejos PDM de ambos municipios expresa cobertura documental desigual, no mayor incidencia de Los Patios. En ninguno se acredita una cadena completa entre vigilancia ejercida, respuesta institucional y decisión gubernamental.
 

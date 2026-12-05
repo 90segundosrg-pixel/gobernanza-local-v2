@@ -126,3 +126,42 @@ La conclusión más sólida que permite el corpus es:
 5. Una vez completados esos cotejos, congelar el capítulo OE1 y pasar a la auditoría del OE2.
 
 **Límite de esta revisión:** se examinaron los archivos consolidados del repositorio reformulado. No se reabrieron todos los PDF, actas, oficios ni bases primarias; por tanto, las cifras se reportan como resultados heredados de cierres previos y no como nuevas verificaciones independientes.
+
+
+## 7. Verificación de figuras y consistencia de matrices — segunda pasada
+
+**Resultado:** se revisaron los SVG H05–H11, el índice de figuras y las dos representaciones de la matriz comparativa.
+
+### 7.1. Figuras
+- H05: 3, 3 y 2; coincide con la clasificación histórica del diseño participativo. Se mantiene explícito que no es puntuación de desempeño.
+- H06: 16 + 18 = 34 registros PDM.
+- H07: 9 + 7 + 8 + 10 + 0 = 34; la distribución coincide con la tabla R1-1.
+- H08: 3 + 1 + 193 = 197 unidades preliminares.
+- H09: Cúcuta 33 + 28 y Los Patios 63 + 13; coincide con los subtotales y complementarios.
+- H10: 9 + 8 + 6 + 10 = 33 registros principales de Cúcuta.
+- H11: 14 + 17 + 32 = 63 filas principales de Los Patios; 14 y 17 son las 31 correspondencias B reportadas y 32 permanecen SC.
+
+La revisión confirma coherencia aritmética y de rótulos con los datos consolidados. No constituye auditoría independiente de las fuentes primarias ni verificación de diseño gráfico en un navegador.
+
+### 7.2. Matriz CSV y versión Markdown
+Se compararon las 18 filas de datos y sus seis columnas. No se encontraron diferencias entre el CSV y la tabla Markdown.
+
+### 7.3. Discrepancia temporal del Oficio 1035 — aclarada, no eliminada
+El cierre documental 25 conserva dos formas de ordenar las 76 filas de Los Patios:
+- Por **bloque institucional ajustado**: 2020 = 5; 2021 = 22; 2022 = 21; 2023 = 15; 2024 = 13.
+- Por **fecha impresa**: 2020 = 6; 2021 = 25; 2022 = 17; 2023 = 15; 2024 = 13.
+
+Ambas series suman 76. No son cifras intercambiables: el propio cierre explica que algunas resoluciones aparecen bajo un bloque y con una fecha impresa diferente. Se actualizó la matriz CSV y Markdown y la nota de la Tabla R1-3 para identificar claramente ambas variables. No se eligió una como «correcta» ni se borraron discordancias.
+
+### 7.4. Control de títulos y numeración histórica
+Se actualizó el encabezado de la matriz comparativa para identificarla como soporte del actual OE1 y evitar que el antiguo rótulo «OE2» se confunda con la nueva arquitectura. Los códigos y nombres históricos de las fuentes se conservan cuando son necesarios para rastrear su procedencia.
+
+### 7.5. Estado de la auditoría del OE1
+- Figuras H05–H11: verificación aritmética/textual completada.
+- CSV y Markdown: consistencia comprobada.
+- Conteo de veedurías de Los Patios: dos variables temporales explicitadas.
+- Validación de cada cifra contra los PDF y expedientes primarios: no realizada en esta pasada; permanece como límite.
+- Revisión visual real de legibilidad de SVG: pendiente.
+- Cotejo de citas y referencias APA 7: pendiente.
+
+**Dictamen de esta segunda pasada:** no se detectaron errores aritméticos en H05–H11 ni divergencias entre las dos versiones de la matriz. Se identificó y aclaró una ambigüedad de presentación de fechas en Los Patios, preservando las dos series del documento fuente.

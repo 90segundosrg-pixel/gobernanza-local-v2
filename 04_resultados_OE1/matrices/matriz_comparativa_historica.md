@@ -1,4 +1,4 @@
-# 30. Matriz comparativa definitiva OE2
+# 30. Matriz comparativa histórica del actual OE1 (antiguo OE2)
 
 ## Alcance
 Ciclo PDM 2020–2023; 2024 separado como contexto o continuidad documentada. Definitiva para integración académica, no certificación de exhaustividad. Se integran cierres existentes sin reabrir fuentes primarias ni modificar códigos.
@@ -16,7 +16,7 @@ Ciclo PDM 2020–2023; 2024 separado como contexto o continuidad documentada. De
 | CTP | Recomendaciones y cotejo | 197 unidades: CT 3, CP 1, SC 193; 102 abordadas en Planeación, 12 candidatas sin recodificar; 95 fuera de pasada; 20 candidatas contextuales adicionales | 46 registros principales predominantemente procedimentales; correspondencias temáticas | No comparar tasas ni sumar candidatos; conservar códigos originales | 08;22;23 |
 | CTP | Respuesta y modificación | Concepto favorable salud 29/08/2022 sobre propuesta de Salud; dos indicadores coincidentes con reporte; acto definitivo no localizado | PAT-03,14,15: gestión relacionada sin cotejo exacto; convergencia retrospectiva indirecta decreto 038/2024 | No se acredita cadena causal ni incorporación individual completa | 08;22;29 |
 | Veedurías | Formalización y periodo | 62 filas originales, 61 depuradas; 33 principales y 28 complementarias | 76 filas conservadas; 63 principales y 13 complementarias | Registros administrativos, no organizaciones únicas; depuración asimétrica | 25;27 |
-| Veedurías | Distribución anual por fecha | 2020: sin filas; 2021: 4; 2022: 10; 2023: 19; 2024: 28 (depuradas) | 2020: 6; 2021: 25; 2022: 17; 2023: 15; 2024: 13; bloques ajustados 5,22,21,15,13 | No inferir tendencias poblacionales; conservar discordancias | 25;27 |
+| Veedurías | Distribución anual por fecha | 2020: sin filas; 2021: 4; 2022: 10; 2023: 19; 2024: 28 (depuradas) | Fecha impresa: 2020: 6; 2021: 25; 2022: 17; 2023: 15; 2024: 13. Bloque institucional ajustado: 2020: 5; 2021: 22; 2022: 21; 2023: 15; 2024: 13 | No inferir tendencias poblacionales; conservar discordancias | 25;27 |
 | Veedurías | Orientación sectorial | Núcleo: salud 9, educación 8, infraestructura 6, otros 10 | Infraestructura vial, salud, recreación, saneamiento, educación, ambiente, inclusión y gestión pública | Clasificaciones preliminares; no ranking sectorial entre municipios | 25;27 |
 | Veedurías | Pertinencia y PDM | Núcleo: 18 candidatos municipales, 7 por delimitar, 8 externos/institucionales; 33 SC; 61 SC en total | 31 B reportadas en cierre 26 (14 indicadores/productos, 17 programas); 32 SC | Cobertura desigual; cifras B heredadas, sin nueva verificación primaria; no comparar tasas | 26;27 |
 | Veedurías | Continuidad 2024 | 4 registros mencionan contratos/convenios 2023; vínculo PDM no verificado | 13 complementarios separados del núcleo | No presumir continuidad ni sumar al núcleo | 25;27 |
