@@ -14,6 +14,14 @@ La participación ciudadana se entiende como la intervención de personas y orga
 
 Esta distinción impide exigir a todos los mecanismos una misma clase de resultado. Una observación de planeación, una actuación de control social y una intervención en cabildo requieren criterios de análisis acordes con su naturaleza. Los integrantes de juntas de acción comunal serán fuentes de conocimiento sobre las experiencias comunitarias; su inclusión en la encuesta no convierte a las juntas en un cuarto mecanismo objeto de evaluación.
 
+**Figura MC01 (numeración provisional)**
+
+*Delimitación conceptual de los mecanismos estudiados*
+
+![Delimitación conceptual de los mecanismos estudiados](../../10_figuras/reformuladas/MC01_delimitacion_mecanismos.svg)
+
+*Nota.* Elaboración propia. La figura distingue los mecanismos objeto de estudio de los actores comunitarios consultados. Su lectura orienta la delimitación de las unidades de análisis y las fuentes de información.
+
 ## 2.3.3. Funcionamiento e incidencia efectiva
 
 El funcionamiento efectivo se refiere al desarrollo observable de las funciones de cada mecanismo: acceso, representación, deliberación, actuaciones y seguimiento, según corresponda. Su evaluación requiere contrastar el diseño normativo con los soportes disponibles y distinguir entre actuaciones previstas, realizadas y acreditadas.
@@ -37,6 +45,14 @@ Para mantener la continuidad con las matrices históricas, se conservarán sus c
 Los factores jurídicos comprenden las condiciones relacionadas con las competencias, reglas, procedimientos y posibilidades de exigibilidad que enmarcan la participación. Los factores institucionales se refieren a las prácticas y capacidades administrativas que facilitan o dificultan el funcionamiento de los mecanismos, entre ellas la convocatoria, el acceso a información, la coordinación y el seguimiento. Los factores sociales comprenden las condiciones de organización, representación, conocimiento, confianza y disponibilidad de recursos comunitarios.
 
 Estas categorías son herramientas interpretativas y pueden relacionarse entre sí. Una dificultad de acceso a información, por ejemplo, puede tener una dimensión jurídica y otra institucional, mientras sus consecuencias pueden afectar las capacidades comunitarias. El análisis distinguirá las relaciones sustentadas de las hipótesis y conservará las reglas de codificación de las matrices históricas hasta que se justifique cualquier ajuste.
+
+**Figura MC02 (numeración provisional)**
+
+*Interrelación de los factores jurídicos, institucionales y sociales de la incidencia efectiva*
+
+![Interrelación de factores](../../10_figuras/reformuladas/MC02_factores_incidencia.svg)
+
+*Nota.* Elaboración propia. El esquema representa relaciones conceptuales, no relaciones causales comprobadas. Orienta la identificación de factores del OE2 y la operacionalización de la encuesta.
 
 ## 2.3.5. Políticas públicas y desarrollo territorial
 
