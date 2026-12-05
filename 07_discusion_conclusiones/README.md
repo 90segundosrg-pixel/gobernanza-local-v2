@@ -6,3 +6,12 @@ Pendiente discusión que conecte marco jurídico con tres objetivos, con evidenc
 ## Capítulo 7 — Discusión de resultados
 
 Borrador integrado guardado en [discusion_resultados.md](discusion_resultados.md). Articula el marco jurídico transversal y los tres objetivos reformulados. Conserva las diferencias de evidencia, la cobertura desigual entre municipios y el carácter pendiente de la encuesta comunal. No desarrollar limitaciones ni conclusiones definitivas antes de completar la revisión de resultados.
+
+
+## Capítulo 8 — Conclusiones
+
+Desarrollo de las conclusiones correspondientes a los tres objetivos reformulados: [conclusiones.md](conclusiones.md). Se conservan los límites de evidencia, la encuesta comunitaria pendiente y el carácter no certificador del análisis jurídico.
+
+## Capítulo 9 — Recomendaciones
+
+Orientaciones institucionales y territoriales, junto con recomendaciones para la continuidad de la investigación: [recomendaciones.md](recomendaciones.md). Se articulan con las ocho alternativas del objetivo específico 3 y no se presentan como decisiones adoptadas.
