@@ -30,7 +30,7 @@ Se recomienda que los concejos municipales y las dependencias responsables, dent
 
 ### 6. Ampliar las capacidades comunitarias y las condiciones de inclusión
 
-Se recomienda promover espacios de orientación y formación dirigidos a organizaciones comunales y ciudadanía interesada sobre los mecanismos de participación, el acceso a información, la elaboración de propuestas y las rutas institucionales disponibles. Su diseño debe reconocer las diferencias de experiencia y conocimiento de los participantes, incorporar canales presenciales y accesibles y evitar que la formación traslade a las comunidades la responsabilidad por las deficiencias institucionales. La encuesta comunitaria pendiente puede aportar información para ajustar contenidos y prioridades, una vez aplicada y analizada.
+Se recomienda promover espacios de orientación y formación dirigidos a organizaciones comunales y ciudadanía interesada sobre los mecanismos de participación, el acceso a información, la elaboración de propuestas y las rutas institucionales disponibles. Su diseño debe reconocer las diferencias de experiencia y conocimiento de los participantes, incorporar canales presenciales y accesibles y evitar que la formación traslade a las comunidades la responsabilidad por las deficiencias institucionales. El instrumento comunitario diseñado se conserva como insumo pendiente por acuerdo con el tutor; no se condiciona a su aplicación la formulación de estas recomendaciones.
 
 ### 7. Fortalecer la coordinación institucional con responsabilidades claras
 
@@ -46,9 +46,9 @@ Se recomienda que, si las entidades competentes adoptan las alternativas propues
 
 Antes de presentar el informe como versión definitiva, se recomienda cotejar directamente las normas y providencias citadas, incorporar el análisis específico de la Ley 850 de 2003 y las disposiciones pertinentes de la Ley 1757 de 2015, y resolver las discrepancias documentales señaladas en el capítulo jurídico. Esta revisión permitirá que las alternativas propuestas se apoyen en referencias jurídicas completas y actualizadas. El marco jurídico debe permanecer como fundamento transversal y no reintroducirse como objetivo específico.
 
-### 10. Completar la perspectiva comunitaria mediante la encuesta a integrantes de juntas de acción comunal
+### 10. Mantener documentado el estado pendiente de la encuesta comunitaria
 
-Se recomienda aplicar el instrumento diseñado a integrantes de juntas de acción comunal de ambos municipios, una vez definida y documentada la estrategia de convocatoria, participación voluntaria y tratamiento de la información. El análisis deberá diferenciar conocimiento de los mecanismos, participación directa, barreras experimentadas y valoración de la incidencia. También deberá reportar con transparencia el número de personas invitadas, respuestas recibidas, cobertura territorial y limitaciones de participación. Hasta completar este proceso, no deben formularse afirmaciones generales sobre la opinión de las comunidades.
+Conforme al acuerdo establecido con el tutor, la encuesta a integrantes de juntas de acción comunal permanece diseñada, pero no se aplicará en esta etapa. Se recomienda conservar el instrumento y su protocolo como soporte metodológico pendiente, sin convocar participantes, levantar datos ni anticipar resultados. Cualquier decisión futura de aplicación deberá contar con autorización académica, actualización metodológica y las garantías correspondientes de consentimiento, custodia y protección de datos. La ausencia de esta encuesta debe declararse como delimitación del trabajo realizado, no como un resultado comunitario ni como una tarea que condicione automáticamente el cierre del informe.
 
 ### 11. Validar la viabilidad de las alternativas antes de recomendar su adopción
 
@@ -64,4 +64,4 @@ Cualquier adopción deberá respetar la naturaleza y autonomía de cada mecanism
 
 ## Control de alcance
 
-Las recomendaciones recuperan y reorganizan las ocho alternativas del capítulo 6, sus seis líneas estratégicas y la hoja de ruta diferenciada para Cúcuta y Los Patios. Se incorporan recomendaciones de continuidad investigativa sobre la verificación jurídica y la encuesta comunitaria pendiente. Ninguna recomendación constituye una decisión administrativa, una obligación jurídica nueva, un compromiso presupuestal ni evidencia de implementación. Las metas y horizontes del capítulo 6 conservan su carácter orientativo y requieren validación antes de ser adoptados.
+Las recomendaciones recuperan y reorganizan las ocho alternativas del capítulo 6, sus seis líneas estratégicas y la hoja de ruta diferenciada para Cúcuta y Los Patios. Se incorporan recomendaciones de continuidad investigativa sobre la verificación jurídica y la conservación del instrumento comunitario como pendiente, conforme al acuerdo con el tutor. Ninguna recomendación constituye una decisión administrativa, una obligación jurídica nueva, un compromiso presupuestal ni evidencia de implementación. Las metas y horizontes del capítulo 6 conservan su carácter orientativo y requieren validación antes de ser adoptados.

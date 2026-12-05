@@ -18,7 +18,7 @@ Se solicitarán a las dependencias competentes de acción comunal y a las organi
 
 ## 3.9.4. Determinación de la muestra
 
-La muestra estará conformada por integrantes de las juntas de acción comunal de Cúcuta y Los Patios que, cumpliendo los criterios de inclusión establecidos, manifiesten voluntariamente su interés en participar. Se empleará un muestreo no probabilístico por participación voluntaria, con convocatoria orientada a la diversidad territorial y de perfiles.
+La muestra no se conforma en esta etapa, dado que la encuesta permanece sin aplicación por acuerdo con el tutor. El muestreo no probabilístico por participación voluntaria se conserva únicamente como estrategia propuesta para una eventual fase posterior, sujeta a autorización académica.
 
 No se establecerá anticipadamente un tamaño muestral fijo. La cantidad definitiva corresponderá al número de participantes únicos elegibles que respondan durante el período de aplicación del instrumento, el cual se definirá antes de iniciar la convocatoria. No se requiere conocer el universo exacto para calcular una muestra probabilística, puesto que no se pretende realizar inferencia poblacional. La información disponible sobre el universo servirá para contextualizar la cobertura.
 
@@ -35,6 +35,6 @@ Se procurará incluir ambos municipios, zonas urbanas y rurales y diferentes per
 | Experiencia | Con y sin participación directa en mecanismos |
 | Reclutamiento | Invitaciones, respuestas elegibles, exclusiones y no respuesta cuando el denominador sea conocido |
 
-Las frecuencias describirán a los participantes efectivos. Se reportarán denominadores válidos, datos faltantes y diferencias de cobertura; no se extrapolarán porcentajes al universo comunal. La selección y el cuestionario quedan sujetos a validación del tutor. No se ha determinado el universo ni aplicado la encuesta.
+Las frecuencias describirán a los participantes efectivos. Se reportarán denominadores válidos, datos faltantes y diferencias de cobertura; no se extrapolarán porcentajes al universo comunal. La selección y el cuestionario quedan sujetos a validación del tutor. No se ha determinado el universo, no se ha convocado a participantes y no se ha aplicado la encuesta. Su estado pendiente corresponde a un acuerdo con el tutor y no a una omisión accidental del trabajo de campo.
 
 Fuente: anteproyecto F-7-9-2, §§7.4, 7.5, 7.8; diseño metodológico V2. La estrategia de encuesta es una propuesta nueva, no una prescripción del anteproyecto.

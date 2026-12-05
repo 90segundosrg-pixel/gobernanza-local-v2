@@ -4,7 +4,7 @@
 
 La investigación permitió examinar la participación ciudadana en la gestión pública de Cúcuta y Los Patios desde una perspectiva que relaciona el marco jurídico, el funcionamiento de los mecanismos y las condiciones que pueden favorecer u obstaculizar su incidencia. El análisis de los Consejos Territoriales de Planeación (CTP), las veedurías ciudadanas y los cabildos abiertos muestra que la existencia de espacios formalmente reconocidos es un punto de partida, pero no basta para establecer qué tanto logran conectar las demandas de la ciudadanía con las decisiones públicas.
 
-Las conclusiones que se presentan responden a los tres objetivos específicos reformulados y se circunscriben a la evidencia efectivamente examinada. Por ello, diferencian los hallazgos documentales, las interpretaciones derivadas de las matrices y el alcance exploratorio de los testimonios disponibles. No se atribuyen efectos causales ni se presentan como resultados las encuestas comunitarias que aún no han sido aplicadas.
+Las conclusiones que se presentan responden a los tres objetivos específicos reformulados y se circunscriben a la evidencia efectivamente examinada. Por ello, diferencian los hallazgos documentales, las interpretaciones derivadas de las matrices y el alcance exploratorio de los testimonios disponibles. No se atribuyen efectos causales ni se presentan resultados de la encuesta comunitaria, cuya aplicación quedó pendiente por acuerdo con el tutor.
 
 ## 8.2. Conclusiones derivadas del primer objetivo: funcionamiento de los mecanismos
 
@@ -24,7 +24,7 @@ Las conclusiones que se presentan responden a los tres objetivos específicos re
 
 7. **El seguimiento y la trazabilidad aparecen como una convergencia temática relevante, pero no como una relación causal demostrada.** La triangulación identificó complementariedades entre fuentes y una convergencia alrededor del seguimiento, mientras diez de los diecisiete factores no cuentan con contraste específico en la matriz histórica. Esta situación permite orientar el fortalecimiento institucional, pero exige conservar la diferencia entre hechos documentados, percepciones exploratorias y aspectos todavía no corroborados.
 
-8. **La evidencia comunitaria disponible no permite generalizar percepciones a los dos municipios.** Los registros testimoniales históricos fueron limitados, se concentraron en Cúcuta y no constituyen una muestra representativa de integrantes de juntas de acción comunal. En consecuencia, no es posible afirmar que exista una percepción compartida por las comunidades de Cúcuta y Los Patios. La encuesta comunitaria prevista sigue siendo necesaria para ampliar esta dimensión y deberá permitir distinguir entre conocimiento de los mecanismos, experiencia directa y valoración de su funcionamiento.
+8. **La evidencia comunitaria disponible no permite generalizar percepciones a los dos municipios.** Los registros testimoniales históricos fueron limitados, se concentraron en Cúcuta y no constituyen una muestra representativa de integrantes de juntas de acción comunal. En consecuencia, no es posible afirmar que exista una percepción compartida por las comunidades de Cúcuta y Los Patios. La encuesta comunitaria fue diseñada, pero su aplicación quedó pendiente por acuerdo con el tutor. En consecuencia, esta investigación no incorpora resultados de esa fuente y limita expresamente sus afirmaciones a la evidencia documental y testimonial histórica disponible.
 
 ## 8.4. Conclusiones derivadas del tercer objetivo: alternativas de fortalecimiento
 

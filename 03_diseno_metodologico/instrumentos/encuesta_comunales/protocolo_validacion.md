@@ -1,3 +1,11 @@
+# Estado del instrumento T5 — pendiente por acuerdo con el tutor
+
+La encuesta a integrantes de juntas de acción comunal queda expresamente pendiente y no será aplicada en esta etapa, conforme al acuerdo con el tutor. El cuestionario y este protocolo se conservan como materiales de diseño, sin validación, pilotaje, convocatoria ni recolección de datos.
+
+Cualquier reactivación futura requerirá autorización académica y ejecución de los pasos de validación y aplicación descritos en una nueva versión del protocolo. Hasta entonces, no se producirán resultados ni se incluirán datos comunitarios derivados de este instrumento.
+
+---
+
 # Protocolo de validación y aplicación — pendiente
 
 1. Revisión académica de pertinencia, claridad, neutralidad y correspondencia con objetivos; completar consentimiento y custodia.

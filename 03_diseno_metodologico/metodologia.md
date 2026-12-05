@@ -4,7 +4,7 @@
 
 La investigación conserva el enfoque cualitativo y el alcance descriptivo-explicativo establecidos en el anteproyecto (§7.1). Su propósito es comprender las condiciones bajo las cuales los mecanismos participativos funcionan y adquieren posibilidades de incidencia en las decisiones municipales. La descripción caracteriza actuaciones y experiencias; la explicación se desarrolla en sentido interpretativo, mediante el contraste de factores y fuentes, sin presumir identificación causal.
 
-La incorporación de una encuesta a comunales introduce un apoyo cuantitativo descriptivo al enfoque predominantemente cualitativo. Esta adaptación, propuesta en respuesta a la orientación del tutor, deberá validarse metodológicamente antes de la aplicación. Las frecuencias no sustituyen la interpretación contextual ni autorizan generalizaciones estadísticas sin un diseño muestral apropiado.
+Se conserva el enfoque cualitativo predominante. La encuesta dirigida a integrantes de juntas de acción comunal fue diseñada como instrumento complementario, pero su aplicación queda expresamente pendiente por acuerdo con el tutor. Por tanto, no se incorpora como técnica ejecutada, no genera resultados en esta versión y no modifica la base empírica utilizada para los tres objetivos. Su eventual aplicación requerirá una decisión académica posterior y una actualización explícita del diseño metodológico.
 
 ## 3.2. Método y delimitación
 
@@ -20,7 +20,7 @@ Las unidades institucionales son los CTP, las veedurías ciudadanas y los cabild
 
 El diseño testimonial original se conserva como antecedente histórico, sin nuevas convocatorias a perfiles institucionales o especializados. La nueva población y muestra se delimitan exclusivamente a comunales, por instrucción expresa del usuario.
 
-La nueva encuesta se dirigirá a integrantes adultos de juntas de acción comunal con experiencia territorial durante 2020–2024. Se empleará muestreo no probabilístico por participación voluntaria, sin tamaño muestral fijo anticipado. La cantidad definitiva será el número de participantes únicos elegibles durante el período de aplicación previamente definido. Se buscará diversidad territorial y de perfiles, sin presumir representatividad estadística.
+Se ha delimitado como población potencial a integrantes adultos de juntas de acción comunal con experiencia territorial durante 2020–2024. Sin embargo, la encuesta no se aplicará en esta etapa, conforme al acuerdo con el tutor. En consecuencia, no se activa el procedimiento de muestreo ni se fija una cantidad de participantes; población y estrategia de selección quedan documentadas como diseño pendiente, sin constituir trabajo de campo ejecutado.
 
 ## 3.4. Técnicas e instrumentos
 
@@ -44,14 +44,14 @@ Se conserva el análisis exegético-sistemático de disposiciones y jurisprudenc
 
 ### 3.4.5. Técnica 5. Encuesta a comunales
 
-La encuesta busca ampliar la perspectiva comunitaria mediante preguntas sobre conocimiento y experiencia en los mecanismos, acceso a información, funcionamiento, tratamiento de aportes, factores jurídicos, institucionales y sociales y alternativas de fortalecimiento. Se distinguirán experiencias directas, percepciones y desconocimiento; las opciones no sabe y no aplica se tratarán separadamente. El instrumento deberá someterse a revisión de contenido y pilotaje antes de su aplicación. La encuesta no se ha aplicado.
+La encuesta fue diseñada para ampliar la perspectiva comunitaria mediante preguntas sobre conocimiento y experiencia en los mecanismos, acceso a información, funcionamiento, tratamiento de aportes, factores jurídicos, institucionales y sociales y alternativas de fortalecimiento. Por acuerdo con el tutor, su aplicación queda pendiente y no forma parte del trabajo de campo ejecutado ni de los resultados presentados. El instrumento se conserva como insumo metodológico para una eventual etapa posterior; no se reportan validación, pilotaje ni respuestas.
 
 ## 3.5. Correspondencia metodológica
 
 | Objetivo | Fuentes y técnicas | Estrategia analítica | Producto |
 |---|---|---|---|
-| OE1. Evaluar funcionamiento | Documentos, marco jurídico, testimonios y encuesta | Contraste normativo-documental y descriptivo de experiencias | Evaluación comparada y trazabilidad |
-| OE2. Identificar factores | Documentos, entrevistas, grupo focal y encuesta; marco jurídico transversal | Codificación temática, descripción de respuestas y triangulación | Matriz interpretativa de factores |
+| OE1. Evaluar funcionamiento | Documentos y testimonios históricos; encuesta diseñada y diferida | Contraste normativo-documental y descriptivo de experiencias | Evaluación comparada y trazabilidad |
+| OE2. Identificar factores | Documentos, entrevistas y grupo focal históricos; encuesta diseñada y diferida; marco jurídico transversal | Codificación temática, descripción de respuestas y triangulación | Matriz interpretativa de factores |
 | OE3. Establecer alternativas | Síntesis de OE1 y OE2, referentes jurídicos y teóricos | Valoración de pertinencia, evidencia, viabilidad y seguimiento | Alternativas de fortalecimiento |
 
 *Nota.* Elaboración propia a partir del anteproyecto y los objetivos reformulados. Las técnicas pendientes no constituyen evidencia disponible.
