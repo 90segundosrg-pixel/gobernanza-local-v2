@@ -20,7 +20,7 @@ Las unidades institucionales son los CTP, las veedurías ciudadanas y los cabild
 
 El diseño testimonial original se conserva como antecedente histórico, sin nuevas convocatorias a perfiles institucionales o especializados. La nueva población y muestra se delimitan exclusivamente a comunales, por instrucción expresa del usuario.
 
-La nueva encuesta se dirigirá a integrantes adultos de juntas de acción comunal con experiencia territorial durante 2020–2024. Antes de establecer el tamaño de muestra se deberá identificar el universo elegible, las fuentes de contacto y la distribución municipal y territorial. La selección no probabilística razonada es una opción preliminar, sujeta a validación. No se presume representatividad estadística.
+La nueva encuesta se dirigirá a integrantes adultos de juntas de acción comunal con experiencia territorial durante 2020–2024. Se empleará muestreo no probabilístico por participación voluntaria, sin tamaño muestral fijo anticipado. La cantidad definitiva será el número de participantes únicos elegibles durante el período de aplicación previamente definido. Se buscará diversidad territorial y de perfiles, sin presumir representatividad estadística.
 
 ## 3.4. Técnicas e instrumentos
 
@@ -109,8 +109,8 @@ Matrices completas: [coherencia](matriz_coherencia.csv) y [operacionalización](
 
 ## 3.9. Población y muestra
 
-La selección distingue el componente testimonial previsto originalmente de la nueva encuesta a integrantes de JAC. Se propone selección intencional por criterio y diversidad territorial, sin establecer tamaño definitivo hasta identificar el marco accesible. El desarrollo completo, los criterios originales de selección y los controles de cobertura se incorporarán como parte de este apartado en la consolidación final: [Población y muestra](poblacion_muestra.md).
+La selección distingue el componente testimonial previsto originalmente de la nueva encuesta a integrantes de JAC. Se establece selección no probabilística por participación voluntaria, con criterios de inclusión y diversidad territorial, sin tamaño fijo anticipado. El desarrollo completo, los criterios originales de selección y los controles de cobertura se incorporarán como parte de este apartado en la consolidación final: [Población y muestra](poblacion_muestra.md).
 
 ## Control editorial
 
-Fuente directamente consultada: anteproyecto, numerales 7.1–7.8; borrador metodológico V2 anterior. Se mantiene la estructura original de técnicas y fases, incorporando la encuesta como técnica 5. Pendientes: aprobación de la delimitación de implementación, validación del enfoque con apoyo descriptivo, determinación de población y muestra, revisión de instrumentos y comprobación de ejecución histórica. Matrices de coherencia y operacionalización actualizadas en 3.8; validación del instrumento pendiente.
+Fuente directamente consultada: anteproyecto, numerales 7.1–7.8; borrador metodológico V2 anterior. Se mantiene la estructura original de técnicas y fases, incorporando la encuesta como técnica 5. Pendientes: aprobación de la delimitación de implementación, validación del enfoque con apoyo descriptivo, definición del período de convocatoria y registro de la muestra efectiva, revisión de instrumentos y comprobación de ejecución histórica. Matrices de coherencia y operacionalización actualizadas en 3.8; validación del instrumento pendiente.

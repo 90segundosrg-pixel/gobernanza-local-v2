@@ -16,11 +16,13 @@ Se excluirán quienes no cumplan elegibilidad, no consientan o presenten respues
 
 Se solicitarán a las dependencias competentes de acción comunal y a las organizaciones de segundo grado listados o cifras agregadas de JAC y afiliación, con fecha de corte, zona y cobertura histórica. El número de juntas no equivale al número de afiliados elegibles. Los directorios actuales tampoco acreditan por sí solos afiliación durante 2020–2024. Se registrarán fuentes, cobertura y vacíos; los contactos se custodiarán fuera del repositorio público.
 
-## 3.9.4. Estrategia muestral propuesta
+## 3.9.4. Determinación de la muestra
 
-Se propone muestreo no probabilístico intencional por criterio, con búsqueda de diversidad territorial y de roles. La selección combinará invitaciones a distintas JAC urbanas y rurales, directivos y afiliados, y personas con y sin experiencia directa en mecanismos. Se evitará depender exclusivamente de un dirigente o una cadena de contactos. Se buscará cobertura en ambos municipios sin presumir que una distribución equilibrada representa sus poblaciones.
+La muestra estará conformada por integrantes de las juntas de acción comunal de Cúcuta y Los Patios que, cumpliendo los criterios de inclusión establecidos, manifiesten voluntariamente su interés en participar. Se empleará un muestreo no probabilístico por participación voluntaria, con convocatoria orientada a la diversidad territorial y de perfiles.
 
-No se fija todavía un tamaño numérico definitivo: se requiere conocer el marco accesible, capacidad de convocatoria y recursos. Una meta operativa podrá acordarse antes de aplicar la encuesta, documentando su justificación y cobertura. No se aplicará una fórmula de margen de error a una muestra intencional. Si se obtiene un marco individual completo y se decide realizar selección aleatoria, deberá rediseñarse y aprobarse el procedimiento antes del campo.
+No se establecerá anticipadamente un tamaño muestral fijo. La cantidad definitiva corresponderá al número de participantes únicos elegibles que respondan durante el período de aplicación del instrumento, el cual se definirá antes de iniciar la convocatoria. No se requiere conocer el universo exacto para calcular una muestra probabilística, puesto que no se pretende realizar inferencia poblacional. La información disponible sobre el universo servirá para contextualizar la cobertura.
+
+Se procurará incluir ambos municipios, zonas urbanas y rurales y diferentes perfiles comunales, sin imponer cuotas numéricas. Los resultados tendrán alcance descriptivo e interpretativo y servirán como insumo complementario para la triangulación. Se reconocerán el sesgo de autoselección y las limitaciones de representatividad. No se calculará margen de error estadístico.
 
 ## 3.9.5. Control de cobertura
 
