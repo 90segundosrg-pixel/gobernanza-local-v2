@@ -82,6 +82,30 @@ En 2022 se identifican dos convocatorias sin quórum, una socialización informa
 
 El contraste de salud de PAT-03, PAT-14 y PAT-15 permite identificar gestión relacionada con los temas examinados, sin cotejo completo de la meta adoptada, recomendación específica y respuesta institucional. En conjunto, la documentación permite caracterizar el ejercicio procedimental y sus barreras, pero no establecer una cadena individual completa de incidencia.
 
+
+
+**Tabla R1-5. Hallazgos individualizados del CTP de Los Patios**
+
+| Código histórico | Hallazgo | Soporte |
+| --- | --- | --- |
+| H-PAT-B01-01 | Renovación y representación | A01–A03 |
+| H-PAT-B01-02 | Acceso físico a documentos | A03-E04 |
+| H-PAT-B01-03 | Comisiones de revisión PDM | A03-E07 |
+| H-PAT-B01-04 | Seguimiento y observaciones | A04 |
+| H-PAT-B01-05 | Conectividad | A05-E04 |
+| H-PAT-B01-06 | Documentación anticipada | A05-E03 |
+| H-PAT-B01-07 | Quórum | A05,A09,A10 |
+| H-PAT-B01-08 | Horarios laborales | A09-E05 |
+| H-PAT-B01-09 | Canales de comunicación | A09-E03 |
+| H-PAT-B01-10 | Vacío documental 2023 | Control longitudinal |
+| H-PAT-B01-11 | Convergencia indirecta de representación | A02,B01.2-01 |
+| H-PAT-B01-12 | Diferencias de versiones de actos | B01.2 |
+| H-PAT-B01-13 | Controversias internas 2024 | A12 |
+
+*Nota.* Síntesis de elaboración propia a partir de [07_recuperacion_OE2_los_patios.md](https://github.com/90segundosrg-pixel/investigacion-gobernanza-/blob/426e858bc01f0961adec675a61143cb159d4cb04/INFORME_FINAL/00_consolidacion_maestra/07_recuperacion_OE2_los_patios.md); conserva el alcance del cotejo histórico.
+
+La lectura conjunta muestra que la representación sectorial no agota las condiciones de participación: el acceso anticipado a documentos, los horarios y el quórum condicionan la posibilidad de deliberar. La convergencia retrospectiva del Decreto 038/2024 no sustituye el acto original de 2020. Los 13 códigos son agrupaciones históricas, no 13 eventos independientes.
+
 ### 4.4.2. Cúcuta: ejercicio consultivo y correspondencias sectoriales
 
 El inventario consolidado del CTP comprende 178 archivos y 169 huellas SHA distintas. Esta diferencia expresa duplicación de contenido en el inventario, no número de actuaciones. El acta de marzo de 2021 registra dificultades de representación; los conceptos de julio y agosto de 2022 permiten observar el ejercicio consultivo.
@@ -101,6 +125,43 @@ La documentación de programación de 2023 tampoco acredita por sí sola la ejec
 ![Estados de cotejo del concepto CTP Cúcuta](../10_figuras/historicas/08.svg)
 
 *Nota.* Elaboración propia recuperada del informe histórico; interpretar según los denominadores y límites del apartado. No constituye nueva verificación primaria.
+
+
+
+**Tabla R1-6. Candidatos de correspondencia en Planeación, Cúcuta**
+
+| Código | Recomendación | Localizador del informe |
+| --- | --- | --- |
+| G01.03 | Presupuesto programado | 47–121 |
+| G01.04 | Presupuesto ejecutado | 47–121 |
+| G01.05 | Proyectos | 47–121 |
+| G01.06 | Actividades | 63–95 |
+| G01.07 | Metas programadas | 63–95 |
+| G01.08 | Logros obtenidos | 63–95 |
+| G03.02 | Datos de ejecución y cumplimiento | 2393–2573 |
+| E01.01 | Regularización de asentamientos | 1706–1800 |
+| EC02.03 | Cuantificar estudios POT | 217–237 |
+| EC03.02 | Informar ajustes revisión 2018 | 231–237 |
+| EC06.04 | Metas de subsidios | 1127–1382 |
+| EC07.02 | Expansión vegetativa | 1414–1487 |
+
+*Nota.* Síntesis de elaboración propia a partir de [18_contraste_planeacion_CTP_cucuta_2022.md](https://github.com/90segundosrg-pixel/investigacion-gobernanza-/blob/426e858bc01f0961adec675a61143cb159d4cb04/INFORME_FINAL/00_consolidacion_maestra/18_contraste_planeacion_CTP_cucuta_2022.md); conserva el alcance del cotejo histórico.
+
+Las doce unidades conservan SC en la matriz original: son candidatas, no recodificaciones. El seguimiento a proyectos y la información financiera muestran correspondencias de contenido, pero no acreditan que la administración respondiera a cada observación. La revisión de 102 unidades dejó 90 sin cambio y otras 95 fuera de esa pasada.
+
+
+**Tabla R1-7. Contraste de recomendaciones del expediente salud**
+
+| Unidad | Evidencia | Límite |
+| --- | --- | --- |
+| Hospitales segundo nivel | Meta 1, avance 0,3; líneas 1110–1120 | No acredita hospital terminado |
+| Hospitales primer nivel adecuados | Meta 7, avance 0,7; líneas 1193–1205 | No acredita siete IPS habilitadas |
+| Priorizar zonas de crecimiento | Sin cotejo suficiente | No inferir cumplimiento |
+| Evitar interrupción de servicios | Sin cotejo suficiente | No inferir cumplimiento |
+| Conservar estudios | Prefactibilidad/factibilidad, líneas 1100–1106 | No acredita conservación |
+| Optimizar tiempos | Sin cotejo suficiente | No inferir cumplimiento |
+
+*Nota.* Síntesis de elaboración propia a partir de [20_expediente_salud_CTP_cucuta.md](https://github.com/90segundosrg-pixel/investigacion-gobernanza-/blob/426e858bc01f0961adec675a61143cb159d4cb04/INFORME_FINAL/00_consolidacion_maestra/20_expediente_salud_CTP_cucuta.md); conserva el alcance del cotejo histórico.
 
 ### 4.4.3. Comparación de los CTP
 
@@ -139,6 +200,21 @@ Los 61 registros de la matriz PDM conservan SC, incluidos los 33 principales. Cu
 
 *Nota.* Elaboración propia recuperada del informe histórico; interpretar según los denominadores y límites del apartado. No constituye nueva verificación primaria.
 
+
+
+**Tabla R1-8. Pertinencia preliminar de veedurías Cúcuta**
+
+| Categoría | Núcleo | Total |
+| --- | --- | --- |
+| Candidato municipal | 18 | 29 |
+| Competencia por delimitar | 7 | 20 |
+| Externo o institucional | 8 | 12 |
+| Total | 33 | 61 |
+
+*Nota.* Síntesis de elaboración propia a partir de [27_cierre_veedurias_cucuta.md](https://github.com/90segundosrg-pixel/investigacion-gobernanza-/blob/426e858bc01f0961adec675a61143cb159d4cb04/INFORME_FINAL/00_consolidacion_maestra/27_cierre_veedurias_cucuta.md); conserva el alcance del cotejo histórico.
+
+La pertinencia municipal es un filtro de análisis, no una correspondencia acreditada con el PDM. Los 61 registros conservan SC; cuatro registros de 2024 mencionan contratos o convenios de 2023, sin vínculo específico verificado con metas.
+
 ### 4.5.2. Los Patios
 
 El Oficio 1035 del 30 de noviembre de 2026, respuesta al radicado 1037, permitió sistematizar 76 filas de registro: 63 del periodo principal y 13 complementarias. Se preservaron las filas ante discordancias entre encabezados y fechas impresas, numeraciones repetidas y objetos coincidentes bajo resoluciones distintas. La matriz contiene objetos sintetizados y sectores propuestos, no transcripciones literales de todas las resoluciones.
@@ -156,6 +232,28 @@ En la página 9 del Oficio 1035, según el cierre 25, la Personería informa que
 ![Correspondencia temática de veedurías de Los Patios](../10_figuras/historicas/11.svg)
 
 *Nota.* Elaboración propia recuperada del informe histórico; interpretar según los denominadores y límites del apartado. No constituye nueva verificación primaria.
+
+
+
+**Tabla R1-9. Correspondencias específicas de veedurías Los Patios**
+
+| Tema | Registros PAT-VEE | Página PDM reportada |
+| --- | --- | --- |
+| Fecundidad adolescente, VIH y sífilis | 014, 020, 063 | 153 |
+| Desnutrición aguda | 019, 060 | 153 |
+| Dengue y tuberculosis | 021, 055 | 154 |
+| Diabetes | 023, 054 | 154 |
+| Suicidio | 018, 061 | 155 |
+| Riesgos sanitarios | 017, 062 | 155 |
+| Seguimiento EAPB e IPS | 058 | 155 |
+| Recreación y deporte | 001,003,009,012,028,030,033,034,036,039,043,045,047,048 | 162–163 |
+| Inclusión social | 011 | 169–173 |
+| Gestión ambiental | 027 | 174–176 |
+| Gestión del riesgo | 029 | 177–179 |
+
+*Nota.* Síntesis de elaboración propia a partir de [26_cotejo_pdm_veedurias_los_patios.md](https://github.com/90segundosrg-pixel/investigacion-gobernanza-/blob/426e858bc01f0961adec675a61143cb159d4cb04/INFORME_FINAL/00_consolidacion_maestra/26_cotejo_pdm_veedurias_los_patios.md); conserva el alcance del cotejo histórico.
+
+Se recuperan 14 correspondencias con indicadores/productos y 17 programáticas; 32 registros permanecen SC. El código 054 conserva una errata de origen y requiere verificación. Los localizadores son heredados, no revalidados contra el PDF en esta edición. La coincidencia de objeto de vigilancia y programa permite contextualizar el control social, no demostrar su ejercicio ni incidencia.
 
 ### 4.5.3. Comparación de la formalización
 
