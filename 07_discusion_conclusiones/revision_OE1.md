@@ -165,3 +165,32 @@ Se actualizó el encabezado de la matriz comparativa para identificarla como sop
 - Cotejo de citas y referencias APA 7: pendiente.
 
 **Dictamen de esta segunda pasada:** no se detectaron errores aritméticos en H05–H11 ni divergencias entre las dos versiones de la matriz. Se identificó y aclaró una ambigüedad de presentación de fechas en Los Patios, preservando las dos series del documento fuente.
+
+
+## 8. Verificación de localizadores y cierres documentales — tercera pasada
+
+Se reabrieron los cierres históricos exactos preservados en `00_ARCHIVO_HISTORICO_V1/INFORME_FINAL/00_consolidacion_maestra/` y se contrastaron con las afirmaciones correspondientes del capítulo OE1.
+
+| Cierre consultado | Afirmaciones contrastadas | Resultado |
+|---|---|---|
+| 08 — CTP Los Patios | 12 documentos, 59 páginas, 46 registros principales, referencias contextuales, actuaciones 2020–2022, 89 % autorreportado y límites del corpus | Coincide. El cierre advierte expresamente que no certifica exhaustividad y que no se deben extrapolar resultados del CTP a veedurías y cabildos. |
+| 22 — CTP Cúcuta | 178 archivos, 169 huellas SHA, 197 unidades preliminares, CT 3, CP 1, SC 193, 102 abordadas, 12 candidatas y 95 fuera de esa pasada | Coincide. Se conserva que las candidatas no fueron recodificadas y que el cierre no equivale a revisión integral. |
+| 25 — Veedurías Los Patios | Oficio 1035, 76 filas, 63 principales y 13 complementarias; dos variables de fecha; ausencia de informes en archivos de Personería | Coincide. Se explicitó la diferencia entre bloque institucional ajustado y fecha impresa. |
+| 26 — Cotejo PDM Los Patios | 14 coincidencias con indicadores/productos, 17 programáticas, 32 SC; páginas y registros citados | Coincide con la matriz. El cierre advierte que la extracción del PDM escaneado no fue exhaustiva y que la coincidencia no acredita ejercicio o incidencia. |
+| 27 — Veedurías Cúcuta | 62 filas originales, 61 depuradas, 33 principales, 28 complementarias, sectores y pertinencia | Coincide. Se mantiene que son registros administrativos y no organizaciones únicas ni actuaciones verificadas. |
+| 28 — Cabildos abiertos | Ausencia de expedientes suficientes para reconstruir solicitudes, convocatorias, sesiones, deliberación, respuestas y seguimiento | Coincide. El cierre declara que no hubo búsqueda exhaustiva ni certificación de inexistencia. |
+| 29 — Contraste normativo | Valoración parcial de CTP, veedurías y cabildos; límites de Ley 850 y Ley 1757; escala Fung; brecha de evidencia y legalidad | Coincide. El cierre indica que no se hizo nueva búsqueda normativa ni auditoría primaria y que no se certifica cumplimiento integral. |
+
+### 8.1. Ajustes de interpretación que deben mantenerse
+- En Cúcuta, la cifra de 2022 aparece como 11 filas originales en el cierre y 10 en el conteo depurado; el capítulo conserva ambas referencias y explica la depuración.
+- En Los Patios, las 76 filas no se deben describir como 76 organizaciones ni como 76 veedurías activas.
+- Las 31 correspondencias de Los Patios son temáticas: 14 a indicadores/productos y 17 programáticas; no son prueba de vigilancia ejercida ni de incidencia.
+- El 89 % de Los Patios es autorreporte institucional.
+- El concepto CTP de Cúcuta y la Circular 041 muestran consulta/correspondencia procedimental, no causalidad ni incorporación demostrada.
+- La ausencia de actas o expedientes en el corpus se formula como límite de observación, no como prueba de que no ocurrieron actuaciones.
+
+### 8.2. Referencias y APA 7
+La carpeta `08_referencias/` contiene únicamente un README que declara pendiente la recuperación íntegra, cotejo y normalización APA 7. Por tanto, no es posible certificar todavía la integridad bibliográfica del OE1. El capítulo remite a autores y normas del Informe Fase 4 y a cierres documentales, pero la bibliografía final debe recuperarse y cotejarse antes de congelar el informe.
+
+### 8.3. Dictamen de trazabilidad
+Los localizadores y cierres reabiertos respaldan las cifras y los límites narrados en el capítulo, dentro del alcance de los cierres de consolidación. No se encontraron contradicciones sustantivas entre los cierres 08, 22 y 25–29 y el texto del OE1. La validación sigue siendo de trazabilidad contra documentos de cierre; no reemplaza la inspección de todos los originales (actas, oficios, matrices completas, PDM escaneados y normas oficiales).
