@@ -1,29 +1,162 @@
-# Nuevo objetivo específico 3 — Alternativas de fortalecimiento de la gobernanza participativa
+# 6. Resultados del objetivo específico 3 — Alternativas de fortalecimiento
 
-**Estado:** primera interpretación del antiguo OE4 en función del nuevo objetivo; insumos y metas de adopción sujetos a validación. Fuente íntegra: [OE4 histórico](fuente_historica_OE4.md), [matriz de recomendaciones](matrices/matriz_recomendaciones_historica.csv), [priorización](matrices/matriz_priorizacion_historica.csv) e [indicadores](matrices/fichas_indicadores_historicas.csv).
+## 6.1. Propósito y metodología de formulación
 
-## De la identificación de factores al establecimiento de alternativas
+El objetivo específico 3 consiste en establecer alternativas de fortalecimiento de la gobernanza participativa que contribuyan a mejorar la incidencia efectiva de los mecanismos de participación ciudadana en la formulación e implementación de políticas públicas en los municipios de Cúcuta y Los Patios, a partir de los factores jurídicos, institucionales y sociales identificados. Se emplea síntesis cualitativa propositiva: se identifican necesidades de intervención a partir del diseño jurídico (marco jurídico histórico), las condiciones documentadas (OE1) y los factores integrados (OE2); se traducen en acciones, responsables funcionales, productos, indicadores y condiciones de adopción. Se preservan las diferencias de fuerza probatoria. La propuesta no constituye una política pública adoptada ni una evaluación de impacto.
 
-Si los resultados anteriores permiten reconocer dónde se manifiestan límites de información, seguimiento, accesibilidad y articulación, el tercer objetivo debe explicar qué condiciones permitirían afrontar esos desafíos. La investigación no pretende sustituir la decisión política ni atribuir a una recomendación efectos que no han sido medidos. Se trata de establecer alternativas **coherentes con los hallazgos**, jurídicamente revisables y susceptibles de seguimiento.
+La fundamentación conceptual retoma los referentes del documento maestro §4: gobernanza en red (Aguilar Villanueva, 2010), diseño institucional (Ostrom, 1990), capital social (Putnam, 1993), autoridad participativa (Fung, 2006), poder y espacios participativos (Gaventa, 2006), y ciclo de políticas públicas (Roth Deubel, 2018). Se aplican como lentes interpretativas del diseño, sin nueva revisión bibliográfica ni atribución de citas textuales.
 
-La primera condición es distinguir las funciones de cada mecanismo. Un concepto consultivo del CTP no se convierte en decisión vinculante por mejorar su archivo; una veeduría no pierde autonomía porque se facilite la interlocución institucional; y un cabildo abierto requiere reglas propias de convocatoria, deliberación y respuesta. Por ello, una ruta jurídica diferenciada (R01) constituye una alternativa transversal, siempre sujeta al análisis del régimen aplicable y de las competencias reales de las entidades.
+## 6.2. Modelo de gobernanza participativa verificable
 
-## La trazabilidad como condición para comprender la incidencia
+El modelo propuesto articula cinco componentes: entradas normativas y diagnósticas; acceso e inclusión; deliberación y control social; tratamiento institucional; seguimiento y retroalimentación. La trazabilidad es transversal. La hipótesis de intervención es que mejores condiciones de acceso, coordinación y registro permiten hacer más observable el tratamiento de aportes, sin garantizar su aceptación. Cada mecanismo conserva su autoridad y autonomía. La retroalimentación permite ajustar procedimientos a partir de evidencia y no de cuotas de aprobación de propuestas.
 
-La segunda condición es hacer observable el tratamiento de los aportes ciudadanos. La propuesta R02 plantea registrar identificador, contenido, versión, estado, respuesta y, cuando sea posible, evidencia de ejecución. Esto no significa imponer la aceptación de propuestas como cuota institucional. Significa que la comunidad pueda conocer qué ocurrió con una intervención y que el investigador cuente con soportes para diferenciar propuesta, trámite, decisión y seguimiento.
+**Figura H19 (numeración provisional).** *Modelo de gobernanza participativa verificable*
 
-El análisis anterior también llama la atención sobre barreras operativas en Los Patios: horarios, quórum, conectividad y acceso oportuno a información. La propuesta R03 combina calendario accesible, insumos previos y registro de sesiones, pero cualquier indicador de quórum debe respetar los requisitos legales; una meta administrativa no autoriza sesionar sin el mínimo exigido. En Cúcuta, la estandarización de soportes sectoriales y la trazabilidad de conceptos permiten plantear un énfasis institucional distinto, sin convertir las diferencias en una clasificación de eficiencia municipal.
+![Modelo propuesto](../10_figuras/historicas/19.svg)
 
-## Control social, inclusión y coordinación
+*Nota.* Elaboración propia recuperada del análisis histórico; propuesta no implementada ni validada externamente.
 
-Las alternativas sobre expediente de control social (R04) y documentación de cabildos (R05) apuntan a reducir pérdidas de información entre solicitud, actuación y respuesta. Su finalidad es facilitar transparencia y seguimiento, no imponer nuevas obligaciones a organizaciones autónomas. La formación e inclusión (R06) atiende capacidades comunitarias y canales accesibles; la coordinación y recursos (R07) plantea ordenar responsabilidades antes de prometer soluciones presupuestales.
+## 6.3. Líneas estratégicas y recomendaciones
 
-Finalmente, la alternativa R08 propone un tablero con indicadores, fuentes y periodicidad que permita revisar la operación del modelo. La investigación histórica sugirió ocho recomendaciones en seis líneas estratégicas y un sistema de seguimiento. Su matriz multicriterio asignó prioridades de acuerdo con pertinencia, soporte, factibilidad preliminar y posibilidad de medición. Estas prioridades son **juicios analíticos propuestos**, no una valoración presupuestal, una validación experta externa ni una decisión institucional.
+Las seis líneas son: LE1 fortalecimiento jurídico; LE2 trazabilidad; LE3 operación de mecanismos; LE4 capacidades e inclusión; LE5 articulación; LE6 evaluación.
 
-## Alcance académico
+### R01. Ruta jurídica diferenciada
 
-El modelo de gobernanza participativa verificable puede comprenderse como una secuencia de condiciones: reglas y capacidades de acceso; deliberación y control social; tratamiento institucional; seguimiento y devolución a la ciudadanía. El valor del tercer objetivo consiste en justificar por qué estas alternativas responden a los factores identificados, qué evidencias las respaldan y qué incertidumbres persisten antes de una eventual aplicación.
+**Diagnóstico y fundamento:** marco jurídico histórico diseño consultivo y exigibilidad; U16; factores F01 F02 F16. Evitar confundir consulta con decisión vinculante; Fung: autoridad diferenciada. 
 
-Las futuras encuestas a comunales podrán orientar la pertinencia territorial de las alternativas. Por ahora se conservan sus fuentes históricas sin presentarlas como medidas adoptadas ni como resultados de campo. Las ocho recomendaciones deberán revisarse con la nueva evidencia antes de cerrar el capítulo definitivo.
+**Diseño operativo:** Guía validada por mecanismo; rutas de petición y consulta separadas. Responsable funcional propuesto: Planeación y jurídica; concejo en su ámbito. Producto verificable: Acta de validación. Condición de adopción: Revisión jurídica. Meta orientativa: 2 guías; horizonte 0–3 meses desde adopción. Costo relativo bajo, sin estimación monetaria.
 
-**Pendiente:** profundización conceptual, delimitación de competencias, revisión normativa de veedurías y cabildos, validación de prioridades, consulta a actores cuando proceda y definición de líneas base.
+### R02. Trazabilidad de aportes
+
+**Diagnóstico y fundamento:** OE1 §§3–4; U09; factores F05 F06. Hacer observable el tránsito entre deliberación y decisión; ciclo de políticas públicas. 
+
+**Diseño operativo:** Identificador, aporte, versión, tratamiento, decisión y evidencia de ejecución. Responsable funcional propuesto: Planeación y sectoriales, con CTP. Producto verificable: Registro de aportes. Condición de adopción: Inventario y piloto. Meta orientativa: 90%; horizonte 3–6 meses desde adopción. Costo relativo medio, sin estimación monetaria.
+
+### R03. Operación accesible del CTP
+
+**Diagnóstico y fundamento:** OE1 §4.1; factores F03 F04 F08. Reducir barreras de entrada y deliberación; diseño institucional de Ostrom. 
+
+**Diseño operativo:** Calendario, insumos previos, alternativas de acceso y registro de quórum. Responsable funcional propuesto: CTP y administración de apoyo. Producto verificable: Actas y convocatorias. Condición de adopción: Acuerdo operativo. Meta orientativa: 80%; horizonte 0–6 meses desde adopción. Costo relativo medio, sin estimación monetaria.
+
+### R04. Expediente de control social
+
+**Diagnóstico y fundamento:** OE1 §5; U04; factores F04 F05 F11. Facilitar interlocución y rendición de cuentas sin subordinar veedurías. 
+
+**Diseño operativo:** Radicación, estado, respuesta y archivo; informes voluntarios. Responsable funcional propuesto: Alcaldía y Personería según competencia. Producto verificable: Radicados y estados. Condición de adopción: Revisión Ley 850. Meta orientativa: 90%; horizonte 3–6 meses desde adopción. Costo relativo medio, sin estimación monetaria.
+
+### R05. Expediente de cabildos
+
+**Diagnóstico y fundamento:** OE1 §6; contraste 29; factores F02 F05. Diferenciar deliberación, respuesta y compromisos; asegurar memoria institucional. 
+
+**Diseño operativo:** Solicitud, convocatoria, sesión, respuesta y compromisos cuando procedan. Responsable funcional propuesto: Concejo y autoridades competentes. Producto verificable: Expedientes del concejo. Condición de adopción: Validar régimen aplicable. Meta orientativa: 100%; horizonte 0–6 meses desde adopción. Costo relativo bajo, sin estimación monetaria.
+
+### R06. Formación e inclusión
+
+**Diagnóstico y fundamento:** OE1 §4; U02 U03 U14–U18; factores F07 F08 F09 F10 F15 F16 F17. Capital social y capacidades para participar; Putnam y Gaventa. 
+
+**Diseño operativo:** Talleres de rutas, propuestas y canales accesibles; evaluación breve. Responsable funcional propuesto: Área de participación y organizaciones. Producto verificable: Informes de formación. Condición de adopción: Concertar cobertura. Meta orientativa: 2 por municipio; horizonte 3–9 meses desde adopción. Costo relativo medio, sin estimación monetaria.
+
+### R07. Coordinación y recursos
+
+**Diagnóstico y fundamento:** U04–U08; OE1 §5.2 indirecto; factores F11 F12 F13 F14. Gobernanza en red de Aguilar: coordinación sin diluir responsabilidad. 
+
+**Diseño operativo:** Mapa de responsabilidades, recursos y coordinación en instancias existentes. Responsable funcional propuesto: Alcaldía y dependencias. Producto verificable: Actas de coordinación. Condición de adopción: Diagnóstico previo. Meta orientativa: 80%; horizonte 3–9 meses desde adopción. Costo relativo medio, sin estimación monetaria.
+
+### R08. Tablero de seguimiento
+
+**Diagnóstico y fundamento:** OE1 §§3–6; U09; factores F05 F06. Retroalimentación del ciclo de políticas; aprendizaje institucional. 
+
+**Diseño operativo:** Publicar agregados, revisar estados y corregir cuellos de botella. Responsable funcional propuesto: Planeación y custodios de información. Producto verificable: Tablero y archivo de publicación. Condición de adopción: Datos del piloto. Meta orientativa: 4 por año operativo; horizonte 6–12 meses desde adopción. Costo relativo medio, sin estimación monetaria.
+
+### Matriz de correspondencia entre diagnóstico y alternativas
+
+| Alternativa | Línea principal | Factores históricos | Condición de adopción |
+|---|---|---|---|
+| R01 Ruta jurídica diferenciada | LE1 | F01 F02 F16 | Revisión jurídica |
+| R02 Trazabilidad de aportes | LE2 | F05 F06 | Inventario y piloto |
+| R03 Operación accesible del CTP | LE3 | F03 F04 F08 | Acuerdo operativo |
+| R04 Expediente de control social | LE3 | F04 F05 F11 | Revisión Ley 850 |
+| R05 Expediente de cabildos | LE3 | F02 F05 | Validar régimen aplicable |
+| R06 Formación e inclusión | LE4 | F07 F08 F09 F10 F15 F16 F17 | Concertar cobertura |
+| R07 Coordinación y recursos | LE5 | F11 F12 F13 F14 | Diagnóstico previo |
+| R08 Tablero de seguimiento | LE6 | F05 F06 | Datos del piloto |
+
+*Nota.* Asignación editorial de línea principal en esta reformulación; las alternativas pueden contribuir a varias líneas. Los 17 factores están cubiertos como correspondencia de diseño, no como evidencia de efectividad. La [matriz histórica completa](matrices/matriz_recomendaciones_historicas.csv) conserva los campos originales y sus referencias: antiguo OE1 = marco jurídico, antiguo OE2 = actual OE1, antiguo OE3 = actual OE2.
+
+## 6.4. Priorización y viabilidad
+
+Se utiliza una matriz multicriterio de cuatro dimensiones con igual peso: pertinencia (relación con el objetivo), soporte (documental/jurídico directo frente a indirecto o exploratorio), factibilidad preliminar (dependencias operativas) y medición (disponibilidad potencial de registro). Escala 1 baja, 2 media, 3 alta. Para soporte: 3 evidencia directa o convergencia temática, 2 evidencia indirecta o mixta, 1 principalmente percepción exploratoria. Para factibilidad: 3 ajuste de procedimiento existente, 2 coordinación o recursos adicionales previsibles, 1 dependencia estructural no resuelta. Para pertinencia y medición: 3 vínculo directo o indicador verificable, 2 vínculo indirecto o registro por construir, 1 vínculo débil o medición incierta. Suma 4–12: alta 11–12, media 9–10, exploratoria 4–8. Es una valoración editorial analítica, no consulta experta ni evaluación presupuestal. La prioridad no equivale a obligación jurídica.
+
+| Recomendación | Pertinencia | Soporte | Factibilidad | Medición | Total | Prioridad |
+|---|---:|---:|---:|---:|---:|---|
+| R01 | 3 | 3 | 3 | 3 | 12 | Alta |
+| R02 | 3 | 3 | 2 | 3 | 11 | Alta |
+| R03 | 3 | 3 | 2 | 3 | 11 | Alta |
+| R04 | 3 | 3 | 2 | 3 | 11 | Alta |
+| R05 | 3 | 2 | 3 | 3 | 11 | Alta |
+| R06 | 3 | 2 | 2 | 2 | 9 | Media |
+| R07 | 2 | 1 | 2 | 2 | 7 | Exploratoria |
+| R08 | 3 | 3 | 2 | 3 | 11 | Alta |
+
+**Figura H20 (numeración provisional).** *Priorización multicriterio*
+
+![Priorización](../10_figuras/historicas/20.svg)
+
+*Nota.* Elaboración propia recuperada del análisis histórico; propuesta no implementada ni validada externamente.
+
+La Constitución y Ley 152 orientan la planeación participativa; no se transforma el concepto CTP en decisión vinculante ni se crea deber general de respuesta individual. Leyes 1712 y 1755 orientan publicidad y petición bajo su régimen aplicable. Cabildos: Ley 1757 arts. 22–30 según contraste 29; revisar incertidumbres antes de adopción. Veedurías: la Ley 850 quedó fuera del corpus marco jurídico histórico; se exige revisión específica previa a protocolos, sin imponer reportes como condición de autonomía. No se certifica vigencia normativa ni competencia orgánica actual. Los costos bajos suponen adaptación de instrumentos existentes; medios requieren dedicación, coordinación o soporte tecnológico, sujetos a diagnóstico. No se comprometen recursos públicos.
+
+## 6.5. Hoja de ruta propuesta para una eventual adopción territorial
+
+| Municipio | Énfasis inicial | Producto piloto |
+|---|---|---|
+| Cúcuta | Estandarización sectorial y trazabilidad de conceptos CTP; registro de control social | Registro de aportes vinculado a versiones y estados |
+| Los Patios | Quórum, horarios, conectividad, información y expedientes de control social | Calendario accesible y expediente de seguimiento |
+| Ambos | Rutas jurídicas, archivo de cabildos, formación y tablero | Guías y reportes agregados |
+
+La diferenciación se basa en OE1, no en extrapolar testimonios de Cúcuta a Los Patios. Meses 0–3: validar competencias, inventario y líneas base. Meses 3–6: pilotar registros y expedientes. Meses 3–9: formación y coordinación. Meses 6–12: ajustar y poner en marcha tablero; continuar publicación trimestral. Se recomienda aprovechar instancias existentes y concertar con actores autónomos.
+
+**Figura H21 (numeración provisional).** *Hoja de ruta propuesta*
+
+![Hoja de ruta](../10_figuras/historicas/21.svg)
+
+*Nota.* Elaboración propia recuperada del análisis histórico; propuesta no implementada ni validada externamente.
+
+## 6.6. Indicadores y evaluación
+
+Las [fichas completas de indicadores](matrices/fichas_indicadores_historicas.csv) conservan fórmula, fuente, línea base y responsable funcional. La [matriz de priorización](matrices/matriz_priorizacion_historica.csv) conserva también costo relativo y condición de adopción.
+
+| ID | Indicador | Fórmula | Meta propuesta | Periodicidad |
+|---|---|---|---|---|
+| R01 | Guías validadas | Conteo de guías con revisión jurídica documentada | 2 total; una por municipio | Única al mes 3 |
+| R02 | Tratamiento documentado | 100 × aportes elegibles con tratamiento registrado / aportes elegibles recibidos | 90% | Mensual |
+| R03 | Quórum | 100 × sesiones con quórum / sesiones convocadas en período | 80% | Trimestral |
+| R04 | Seguimiento de solicitudes | 100 × solicitudes de control social con estado actualizado / solicitudes recibidas | 90% | Mensual |
+| R05 | Integridad de expedientes | 100 × cabildos realizados con expediente completo según etapa exigible / cabildos realizados | 100% | Trimestral |
+| R06 | Talleres realizados | Conteo de talleres con agenda y registro agregado de asistencia | 2 por municipio | Al mes 9 |
+| R07 | Responsabilidad y recursos | 100 × acciones acordadas con responsable y recurso identificado / acciones acordadas | 80% | Trimestral |
+| R08 | Publicación de reportes | Conteo de reportes trimestrales publicados | 4 por 12 meses de operación | Trimestral desde puesta en marcha |
+
+Todas las líneas base se levantan antes del piloto; no se imputan valores cero. Denominador cero: no aplicable. Definir universo elegible antes de medir, conservar cancelaciones y motivos de convocatoria, evitar excluir casos desfavorables. Los responsables funcionales custodian fuentes y reportan por municipio y mecanismo. Publicar agregados, aplicar protección de datos y revisar calidad de registros. Las metas son orientativas; el 80% de quórum no autoriza sesionar sin quórum y el 100% de expedientes no sustituye deberes legales. R08 mide cuatro reportes por doce meses de operación, no necesariamente durante el primer año de adopción.
+
+Además de productos, evaluar resultados mediante proporción de aportes con decisión vinculada y evidencia de ejecución cuando corresponda, tiempo de tratamiento y accesibilidad percibida. Levantar línea base y acordar metas después del piloto. No fijar cuota de aceptación de propuestas. Un cambio descriptivo antes/después no demuestra causalidad.
+
+## 6.7. Riesgos y salvaguardas
+
+| Riesgo | Mitigación |
+|---|---|
+| Registro burocrático sin uso | Campos mínimos, revisión trimestral y devolución a actores |
+| Exclusión digital | Canales presenciales y accesibles |
+| Confusión de competencias | Validación jurídica y responsables por mecanismo |
+| Exposición de datos | Minimización, acceso restringido y publicación agregada |
+| Falta de recursos | Piloto acotado y estimación de costos previa |
+| Incentivos a maquillar indicadores | Denominadores fijos, evidencia y revisión de casos pendientes |
+
+
+## 6.8. Balance de resultados propositivos
+
+El aporte del modelo consiste en articular las oportunidades de participación con la capacidad institucional de tratar y documentar aportes, sin confundir trazabilidad con aceptación obligatoria. Las seis alternativas de prioridad alta responden principalmente a condiciones jurídicas, documentales y operativas; formación e inclusión requiere concertar cobertura, mientras coordinación y recursos exige diagnóstico adicional por su soporte predominantemente exploratorio. La diferenciación territorial se sustenta en los expedientes del actual OE1, no en una comparación testimonial inexistente. La encuesta comunal pendiente podrá complementar o motivar una revisión explícita de las alternativas, sin anticipar sus resultados. Las conclusiones históricas se conservan para el capítulo final.
+
+## Trazabilidad editorial
+
+Fuente: [capítulo histórico](fuente_historica_OE4.md) y matriz definitiva del antiguo OE4 recuperada del repositorio original. Se preservan ocho alternativas, seis líneas, puntajes, metas orientativas, fórmulas y horizontes. Se incorporan tres SVG históricos existentes; no se certificó su calidad visual. No hubo nueva validación jurídica, presupuestal, bibliográfica ni institucional. Las propuestas no constituyen compromisos públicos ni ejecución. La integración definitiva de anexos y numeración sigue pendiente.

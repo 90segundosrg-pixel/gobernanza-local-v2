@@ -39,3 +39,12 @@ Inventario inicial de las figuras visibles de la reformulación. Todas son de in
 - H16: categorias — insertada en §5.9; revisión visual pendiente.
 - H17: orientacion — insertada en §5.9; revisión visual pendiente.
 - H18: triangulacion — insertada en §5.9; revisión visual pendiente.
+
+
+## Figuras históricas incorporadas al capítulo 6
+
+| ID | Figura | Apartado | Estado |
+|---|---|---|---|
+| H19 | Modelo de gobernanza participativa verificable | 6.2 | Insertada; revisión visual pendiente |
+| H20 | Priorización multicriterio | 6.4 | Insertada; revisión visual pendiente |
+| H21 | Hoja de ruta propuesta | 6.5 | Insertada; revisión visual pendiente |
