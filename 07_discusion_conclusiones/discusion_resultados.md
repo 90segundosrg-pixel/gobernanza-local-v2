@@ -100,7 +100,7 @@ La discusión permite establecer cinco ideas integradoras:
 4. Los factores jurídicos, institucionales y sociales se encuentran relacionados; las capacidades comunitarias y las condiciones institucionales deben fortalecerse de manera articulada.
 5. Las ocho alternativas formuladas ofrecen una ruta propositiva diferenciada para Cúcuta y Los Patios, cuya adopción y evaluación corresponden a etapas posteriores y no forman parte de la ejecución empírica de esta investigación.
 
-La discusión deja así establecido el puente entre los resultados y el balance final del estudio. Las limitaciones, conclusiones y recomendaciones definitivas deberán desarrollarse después de completar y revisar todos los resultados, incluida la decisión metodológica sobre la encuesta comunitaria.
+La discusión deja así establecido el puente entre los resultados y el balance final del estudio. Las limitaciones, conclusiones y recomendaciones definitivas deberán desarrollarse después de completar y revisar todos los resultados, manteniendo la encuesta comunitaria como instrumento diseñado y pendiente por acuerdo con el tutor.
 
 ---
 

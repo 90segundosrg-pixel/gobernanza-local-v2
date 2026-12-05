@@ -11,7 +11,7 @@ Esta versión desarrolla las indicaciones del tutor para el trabajo de grado sob
 - [Marco jurídico: alcance y traslado](02_marco_referencial/05_marco_juridico_jurisprudencial/README.md).
 - [Metodología reformulada](03_diseno_metodologico/metodologia.md).
 - [Matriz de coherencia metodológica](03_diseno_metodologico/matriz_coherencia.csv).
-- [Encuesta a comunales: borrador sujeto a validación](03_diseno_metodologico/instrumentos/encuesta_comunales/instrumento.md).
+- [Encuesta a comunales: instrumento diseñado, aplicación diferida por acuerdo con el tutor](03_diseno_metodologico/instrumentos/encuesta_comunales/instrumento.md).
 - [Resultados del nuevo OE1](04_resultados_OE1/README.md).
 - [Resultados del nuevo OE2](05_resultados_OE2/README.md).
 - [Resultados del nuevo OE3](06_resultados_OE3/README.md).
@@ -29,4 +29,4 @@ El repositorio original **no será modificado**: [investigacion-gobernanza-](htt
 
 ## Estado real
 
-Etapa 00: criterios y arquitectura definidos. Etapa 01: repositorio creado y preparación documental. Etapas 02–04: borradores y migración académica. Encuesta aún no aplicada ni validada. Resultados nuevos de campo, edición APA, Word, PDF y verificación global **pendientes**.
+Etapa 00: criterios y arquitectura definidos. Etapa 01: repositorio creado y preparación documental. Etapas 02–04: borradores y migración académica. Encuesta diseñada, pero no aplicada ni validada; diferida por acuerdo con el tutor y fuera del trabajo de campo de esta versión. Resultados nuevos de campo, edición APA, Word, PDF y verificación global **pendientes**.
