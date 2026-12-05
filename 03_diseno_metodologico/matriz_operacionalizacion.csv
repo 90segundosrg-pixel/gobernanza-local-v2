@@ -1,9 +1,10 @@
-objetivo,categoria,subcategoria,indicador_o_evidencia,fuente
-OE1,Funcionamiento,Operación,"convocatorias; actas; quórum",Documentos CTP
-OE1,Incidencia,Trazabilidad,"aporte; tratamiento; decisión; seguimiento",Matrices PDM y expedientes
-OE1,Representación,Acceso,"composición; participación; accesibilidad",Documentos y encuesta futura
-OE2,Jurídica,Conocimiento y competencia,exigibilidad y reglas aplicables,Normas y testimonios
-OE2,Institucional,Articulación,coordinación y seguimiento,Documentos y testimonios
-OE2,Social,Capacidades,organización y barreras,Grupo focal y encuesta futura
-OE3,Gobernanza,Fortalecimiento,alternativas sustentadas en factores,Triangulación y matriz de recomendaciones
-OE3,Seguimiento,Indicadores,"fórmulas; fuentes; periodicidad",Fichas históricas OE4
+"objetivo","categoria","subcategoria","indicador_o_evidencia","fuente","preguntas_borrador_T5","regla_interpretacion"
+"OE1","Funcionamiento","Operación","Convocatorias; actas; quórum cuando corresponda; actuaciones de control y cabildos","T1; T4","Q9–11, Q16","Actuación documentada frente a experiencia declarada"
+"OE1","Incidencia","Trazabilidad","Aporte; tratamiento; decisión; seguimiento","T1; T4; T2/T3","Q12–15, Q19–20","Percepción separada de incidencia acreditada"
+"OE1","Representación","Acceso","Composición; participación; accesibilidad","T1; T4","Q5–10, Q16","Sin inferir representatividad de la muestra"
+"OE1","Funcionamiento","Deliberación","Oportunidad de intervenir; discusión registrada","T1; T2/T3","Q16, Q20","Diferenciar mecanismo y fuente"
+"OE2","Jurídica","Conocimiento y competencia","Exigibilidad; reglas aplicables; conocimiento declarado","T4; T2/T3","Q8, Q17–18 (parcial)","Añadir ítems específicos de conocimiento y rutas jurídicas"
+"OE2","Institucional","Articulación","Coordinación; información; respuesta; seguimiento","T1; T2/T3","Q13, Q16–18, Q20","Añadir ítem de coordinación; no inferir voluntad sin evidencia"
+"OE2","Social","Capacidades","Organización; formación; barreras; representación","T1; T2/T3","Q5–7, Q17–18, Q20","Añadir ítems de confianza y representación"
+"OE3","Gobernanza","Fortalecimiento","Alternativas sustentadas en factores","Síntesis OE1/OE2; T4","Q21 (insumo)","Preferencia no equivale a viabilidad"
+"OE3","Seguimiento","Indicadores","Fórmulas; fuentes; periodicidad","Fichas históricas antiguo OE4","Sin pregunta directa necesaria","Metas propuestas; no resultados ejecutados"

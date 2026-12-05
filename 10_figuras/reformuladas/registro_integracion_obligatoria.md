@@ -13,5 +13,6 @@
 | MJ01 | Estructura normativa de la investigación | 2.5.5 | Recreación y archivo pendientes |
 | MJ02 | Cotejo jurídico histórico (132/140) | 2.5.7 | Figura histórica 04.svg disponible; integración de versión V2 pendiente |
 | MJ03 | Articulación jurídica con los objetivos reformulados | 2.5.8 | Recreación y archivo pendientes |
+| MD01 | Articulación de objetivos, estrategias y productos metodológicos | 3.8 | SVG guardado e insertado |
 
 Inventario inicial de las figuras visibles de la reformulación. Todas son de inclusión obligatoria por instrucción del usuario. No confundir con tarjetas de estado de ejecución. Conservar también el archivo histórico de figuras V1; su adaptación e integración se revisará sin descartar figuras de la reformulación. No marcar como integrada una figura solo por estar inventariada. Numeración definitiva por orden de aparición. Revisar visualmente y corregir errores antes de exportar.

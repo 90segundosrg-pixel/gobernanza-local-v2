@@ -70,6 +70,43 @@ Se conservan los límites originales de generalización, acceso documental, deli
 
 El tercer objetivo tiene alcance propositivo: establece alternativas fundamentadas, sin comprometer su implementación ni evaluar efectos de intervenciones no realizadas.
 
+
+## 3.8. Coherencia metodológica y operacionalización
+
+La coherencia metodológica se establece a partir de los objetivos aprobados para la reformulación. La evaluación del funcionamiento proporciona la base documental para identificar condiciones de incidencia; el diagnóstico integra esa evidencia con las experiencias de los actores; y el alcance propositivo traduce los hallazgos en alternativas pertinentes. El marco jurídico y teórico orienta transversalmente las tres dimensiones.
+
+**Figura MD01 (numeración provisional)**
+
+*Articulación de objetivos, estrategias y productos metodológicos*
+
+![Articulación metodológica](../10_figuras/reformuladas/MD01_coherencia_metodologica.svg)
+
+*Nota.* Elaboración propia. La figura representa la lógica del diseño, no la ejecución de las técnicas pendientes.
+
+| Objetivo | Categorías | Técnicas | Producto |
+|---|---|---|---|
+| OE1 | Funcionamiento; representación; deliberación; trazabilidad; incidencia | T1 documental; T4 marco jurídico transversal; T2/T3 testimonios complementarios; T5 encuesta pendiente | Evaluación comparada municipal |
+| OE2 | Factores jurídicos; institucionales; sociales | T1 documental; T2 entrevistas; T3 grupo focal; T4 transversal; T5 encuesta pendiente | Factores categorizados y contrastados |
+| OE3 | Gobernanza participativa; viabilidad; capacidades; seguimiento | Síntesis de OE1 y OE2; contraste jurídico y teórico; valoración de alternativas | Alternativas fundamentadas y modelo |
+
+La operacionalización traduce las categorías en evidencias observables, sin reducir el análisis cualitativo a una puntuación. Se conserva la estructura de las matrices previas y se amplía su correspondencia con los instrumentos. Los códigos Q remiten al borrador actual de 21 preguntas, no a un cuestionario validado.
+
+| Objetivo | Categoría | Evidencia | Preguntas preliminares |
+|---|---|---|---|
+| OE1 | Funcionamiento / Operación | Convocatorias; actas; quórum cuando corresponda; actuaciones de control y cabildos | Q9–11, Q16 |
+| OE1 | Incidencia / Trazabilidad | Aporte; tratamiento; decisión; seguimiento | Q12–15, Q19–20 |
+| OE1 | Representación / Acceso | Composición; participación; accesibilidad | Q5–10, Q16 |
+| OE1 | Funcionamiento / Deliberación | Oportunidad de intervenir; discusión registrada | Q16, Q20 |
+| OE2 | Jurídica / Conocimiento y competencia | Exigibilidad; reglas aplicables; conocimiento declarado | Q8, Q17–18 (parcial) |
+| OE2 | Institucional / Articulación | Coordinación; información; respuesta; seguimiento | Q13, Q16–18, Q20 |
+| OE2 | Social / Capacidades | Organización; formación; barreras; representación | Q5–7, Q17–18, Q20 |
+| OE3 | Gobernanza / Fortalecimiento | Alternativas sustentadas en factores | Q21 (insumo) |
+| OE3 | Seguimiento / Indicadores | Fórmulas; fuentes; periodicidad | Sin pregunta directa necesaria |
+
+La revisión detecta cobertura parcial del conocimiento jurídico, coordinación institucional, confianza y representación comunitaria. Estas dimensiones deberán fortalecerse en el cuestionario. Las preguntas de elegibilidad Q1–4 son controles metodológicos, no indicadores de incidencia. La pregunta Q21 aporta preferencias para OE3, pero no valida la viabilidad de alternativas. No se alteran matrices históricas de resultados ni se presume aplicación de la encuesta.
+
+Matrices completas: [coherencia](matriz_coherencia.csv) y [operacionalización](matriz_operacionalizacion.csv).
+
 ## Control editorial
 
-Fuente directamente consultada: anteproyecto, numerales 7.1–7.8; borrador metodológico V2 anterior. Se mantiene la estructura original de técnicas y fases, incorporando la encuesta como técnica 5. Pendientes: aprobación de la delimitación de implementación, validación del enfoque con apoyo descriptivo, determinación de población y muestra, revisión de instrumentos y comprobación de ejecución histórica. Las matrices existentes se revisarán en el siguiente paso; no se afirma que ya estén armonizadas.
+Fuente directamente consultada: anteproyecto, numerales 7.1–7.8; borrador metodológico V2 anterior. Se mantiene la estructura original de técnicas y fases, incorporando la encuesta como técnica 5. Pendientes: aprobación de la delimitación de implementación, validación del enfoque con apoyo descriptivo, determinación de población y muestra, revisión de instrumentos y comprobación de ejecución histórica. Matrices de coherencia y operacionalización actualizadas en 3.8; validación del instrumento pendiente.
