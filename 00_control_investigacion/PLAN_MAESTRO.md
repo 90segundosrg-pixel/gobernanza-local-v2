@@ -25,4 +25,11 @@ Narrativa humana, explicativa y contextual; distinguir evidencia, percepción e 
 00 decisiones y plan; 01 repositorio y procedencia; 02 fundamentación; 03 marco jurídico; 04 metodología; 05 encuesta a comunales; 06 resultados OE1; 07 OE2; 08 OE3; 09 discusión y cierre; 10 APA, tablas y anexos; 11 auditoría y Word/PDF. Una fase sólo se cierra tras cotejo de fuente, guardado, lectura de verificación y evaluación de calidad.
 
 ## Precauciones
-El anteproyecto limitaba implementación mientras título/pregunta la nombran; aclarar alcance. Sustitución «determinan» por «condicionan» en pregunta/objetivo general es propuesta para tutor. El repositorio está actualmente **público** aunque se había solicitado privado; no se depositará información personal de participantes.
+El anteproyecto limitaba implementación mientras título/pregunta la nombran; aclarar alcance. Sustitución «determinan» por «condicionan» en pregunta/objetivo general es propuesta para tutor. El repositorio es **público** por decisión del investigador; no se depositará información personal de participantes.
+
+## Actualización de secuencia
+# Decisión de continuidad académica
+
+Se suspende la migración integral como requisito previo, por instrucción del investigador. V1 permanece intacto como fuente histórica; V2 conserva los archivos ya recuperados y recibe productos reformulados. No se declara completa la migración ni la recuperación de figuras de chats. Se consultará V1 directamente, con ruta, versión y fecha de consulta en cada producto. Se conserva la decisión histórica PRIORIDAD_MIGRACION.md como antecedente, superada en cuanto a secuencia por esta decisión. Ambos repositorios son públicos por decisión del investigador; no publicar testimonios identificables.
+
+La reformulación mantiene tres objetivos: antiguo OE1 al marco jurídico, antiguo OE2 a nuevo OE1, antiguo OE3 a nuevo OE2, antiguo OE4 reformulado a nuevo OE3. Encuesta a comunales pendiente de validación, piloto y aplicación. Se preservan resultados anteriores y sus límites. No se modifica V1.
