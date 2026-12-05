@@ -89,27 +89,17 @@ La coherencia metodológica se establece a partir de los objetivos aprobados par
 | OE2 | Factores jurídicos; institucionales; sociales | T1 documental; T2 entrevistas; T3 grupo focal; T4 transversal; T5 encuesta pendiente | Factores categorizados y contrastados |
 | OE3 | Gobernanza participativa; viabilidad; capacidades; seguimiento | Síntesis de OE1 y OE2; contraste jurídico y teórico; valoración de alternativas | Alternativas fundamentadas y modelo |
 
-La operacionalización traduce las categorías en evidencias observables, sin reducir el análisis cualitativo a una puntuación. Se conserva la estructura de las matrices previas y se amplía su correspondencia con los instrumentos. Los códigos Q remiten al borrador actual de 21 preguntas, no a un cuestionario validado.
-
-| Objetivo | Categoría | Evidencia | Preguntas preliminares |
-|---|---|---|---|
-| OE1 | Funcionamiento / Operación | Convocatorias; actas; quórum cuando corresponda; actuaciones de control y cabildos | Q9–11, Q16 |
-| OE1 | Incidencia / Trazabilidad | Aporte; tratamiento; decisión; seguimiento | Q12–15, Q19–20 |
-| OE1 | Representación / Acceso | Composición; participación; accesibilidad | Q5–10, Q16 |
-| OE1 | Funcionamiento / Deliberación | Oportunidad de intervenir; discusión registrada | Q16, Q20 |
-| OE2 | Jurídica / Conocimiento y competencia | Exigibilidad; reglas aplicables; conocimiento declarado | Q8, Q17–18 (parcial) |
-| OE2 | Institucional / Articulación | Coordinación; información; respuesta; seguimiento | Q13, Q16–18, Q20 |
-| OE2 | Social / Capacidades | Organización; formación; barreras; representación | Q5–7, Q17–18, Q20 |
-| OE3 | Gobernanza / Fortalecimiento | Alternativas sustentadas en factores | Q21 (insumo) |
-| OE3 | Seguimiento / Indicadores | Fórmulas; fuentes; periodicidad | Sin pregunta directa necesaria |
-
-La revisión detecta cobertura parcial del conocimiento jurídico, coordinación institucional, confianza y representación comunitaria. Estas dimensiones deberán fortalecerse en el cuestionario. Las preguntas de elegibilidad Q1–4 son controles metodológicos, no indicadores de incidencia. La pregunta Q21 aporta preferencias para OE3, pero no valida la viabilidad de alternativas. No se alteran matrices históricas de resultados ni se presume aplicación de la encuesta.
+La operacionalización traduce las categorías en evidencias observables, sin reducir el análisis cualitativo a una puntuación. Se conserva la estructura de las matrices previas y se amplía su correspondencia con los instrumentos. Los códigos Q se actualizan en la matriz de operacionalización conforme a la versión 2 del instrumento de 22 preguntas. Se incorporan dimensiones de conocimiento jurídico, coordinación, confianza y representación. Las preguntas de elegibilidad son controles metodológicos. Las preferencias no validan la viabilidad de alternativas.
 
 Matrices completas: [coherencia](matriz_coherencia.csv) y [operacionalización](matriz_operacionalizacion.csv).
 
 ## 3.9. Población y muestra
 
 La selección distingue el componente testimonial previsto originalmente de la nueva encuesta a integrantes de JAC. Se establece selección no probabilística por participación voluntaria, con criterios de inclusión y diversidad territorial, sin tamaño fijo anticipado. El desarrollo completo, los criterios originales de selección y los controles de cobertura se incorporarán como parte de este apartado en la consolidación final: [Población y muestra](poblacion_muestra.md).
+
+## 3.10. Diseño de encuesta a comunales
+
+Se establece un cuestionario de 22 preguntas numeradas, con filtros de consentimiento y elegibilidad, caracterización, conocimiento y experiencia, tratamiento de aportes, factores y alternativas. La ruta de quienes no participaron evita exigir valoraciones de experiencias inexistentes. Se utiliza un mecanismo de referencia y un aporte reciente para las preguntas de incidencia, con denominadores diferenciados. El instrumento completo se incorporará como anexo y su diseño se describe en el cuerpo metodológico. [Instrumento](instrumentos/encuesta_comunales/instrumento.md), [correspondencia](instrumentos/encuesta_comunales/correspondencia_objetivos.md) y [protocolo](instrumentos/encuesta_comunales/protocolo_validacion.md). Validación, piloto y aplicación pendientes.
 
 ## Control editorial
 

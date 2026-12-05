@@ -1,3 +1,10 @@
-# Protocolo de validación y aplicación — no ejecutado
+# Protocolo de validación y aplicación — pendiente
 
-Primero, cotejar preguntas con categorías e indicadores de objetivos. Segundo, juicio académico y revisión con conocedores de organizaciones comunales. Tercero, piloto cognitivo y documentación de cambios; ajustar salto entre participantes y no participantes de mecanismos. Cuarto, construir marco muestral y registrar elegibilidad, invitaciones, no respuestas y modos de aplicación. Quinto, obtener consentimiento informado y custodiar datos originales fuera de GitHub público. Sexto, análisis de recuentos y porcentajes con denominador específico por pregunta, además de respuestas cualitativas anonimizadas. Séptimo, integrar percepciones con fuentes administrativas sin confundir prueba de decisión con autopercepción. No hay datos recogidos todavía.
+1. Revisión académica de pertinencia, claridad, neutralidad y correspondencia con objetivos; completar consentimiento y custodia.
+2. Piloto cognitivo con comunales de perfiles diversos; comprobar comprensión, duración, rutas, opciones excluyentes y recuerdo 2020–2024. Registrar cambios y separar datos piloto de la aplicación definitiva.
+3. Definir fechas de convocatoria, difusión voluntaria en ambos municipios y registro de cobertura, sin tamaño muestral fijo ni exigencia de universo exacto.
+4. Configurar formulario sin recopilación de correo ni inicio de sesión obligatorio. Comprobar rutas de elegibilidad y experiencia. Custodiar respuestas fuera de GitHub público.
+5. Depurar elegibilidad, inconsistencias y duplicados comprobables; no afirmar unicidad perfecta. Conservar respuestas parciales interpretables y documentar denominadores.
+6. Describir frecuencias por pregunta, municipio y mecanismo de referencia cuando la cobertura lo permita; codificar respuestas abiertas y triangular con documentos y testimonios históricos. No generalizar ni atribuir causalidad.
+
+No se ha realizado validación, piloto ni aplicación.
