@@ -29,3 +29,13 @@ Inventario inicial de las figuras visibles de la reformulación. Todas son de in
 | H10 | Orientación sectorial de veedurías de Cúcuta | 4.5 | SVG existente verificado e insertado; revisión visual pendiente |
 | H11 | Correspondencia temática de veedurías de Los Patios | 4.5 | SVG existente verificado e insertado; revisión visual pendiente |
 | H05 | Autoridad participativa según diseño jurídico | 4.7 | SVG existente verificado e insertado; revisión visual pendiente |
+
+
+## Figuras históricas incorporadas al capítulo 5
+
+- H13: corpus — insertada en §5.9; revisión visual pendiente.
+- H14: entrevistas — insertada en §5.9; revisión visual pendiente.
+- H15: grupo_focal — insertada en §5.9; revisión visual pendiente.
+- H16: categorias — insertada en §5.9; revisión visual pendiente.
+- H17: orientacion — insertada en §5.9; revisión visual pendiente.
+- H18: triangulacion — insertada en §5.9; revisión visual pendiente.
