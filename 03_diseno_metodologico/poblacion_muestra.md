@@ -2,23 +2,13 @@
 
 La selección de participantes responde al interés por comprender experiencias y condiciones de participación, no por estimar la prevalencia de participación de todos los habitantes. Se distinguen unidades institucionales, unidades documentales y personas informantes. Las juntas de acción comunal (JAC) son fuentes de experiencia territorial, no un cuarto mecanismo evaluado.
 
-## 3.9.1. Componente testimonial original
+## 3.9.1. Delimitación comunitaria
 
-Se conserva el diseño intencional por criterio del anteproyecto, numerales 7.4 y 7.5.
-
-| Perfil | Cúcuta | Los Patios | Total previsto | Criterio original |
-|---|---:|---:|---:|---|
-| Funcionarios de planeación | 2 | 2 | 4 | Cargo directivo durante 2020–2024 |
-| Representantes CTP | 2 | 2 | 4 | Representación titular de sectores pertinentes y participación documentada en sesiones |
-| Líderes de organizaciones y veedurías | 2 | 2 | 4 | Mínimo dos años de trayectoria en incidencia local |
-| Académicos y expertos | Sin cuota municipal | Sin cuota municipal | 4 | Al menos una publicación pertinente en los últimos cinco años |
-| Total entrevistas | 6 más expertos sin asignación | 6 más expertos sin asignación | 16 | Diseño previsto |
-
-Se previeron dos grupos focales, uno por municipio, de ocho a diez participantes por sesión, con composición mixta de los cuatro perfiles. Estas cantidades no constituyen ejecución acreditada. La cobertura efectiva se establecerá mediante auditoría de los registros históricos, sin sumar participaciones como personas únicas ni afirmar saturación no demostrada.
+Por instrucción expresa del usuario, la nueva población y muestra se circunscriben exclusivamente a integrantes de juntas de acción comunal de Cúcuta y Los Patios. No se contempla nuevo reclutamiento de funcionarios, académicos, expertos ni otros perfiles por su condición institucional. Los testimonios históricos se conservan como fuentes antecedentes independientes, sin incorporarlos a la muestra de la encuesta. Los mecanismos institucionales permanecen como unidades de análisis documental.
 
 ## 3.9.2. Población de la encuesta
 
-La población objetivo comprende personas adultas al momento de responder que hayan integrado una JAC de Cúcuta o Los Patios durante algún tramo de 2020–2024. Se incluirán afiliados y directivos, incluso quienes no conozcan o no hayan utilizado CTP, veedurías o cabildos. La unidad de observación es la persona, no la JAC. Se distinguirá municipio de experiencia, zona, rol y período de vinculación. Una persona con experiencia en ambos municipios responderá por un municipio de referencia previamente definido, evitando duplicación.
+La población objetivo exclusivamente comunitaria comprende personas adultas al momento de responder que hayan integrado una JAC de Cúcuta o Los Patios durante algún tramo de 2020–2024. Se incluirán afiliados y directivos, incluso quienes no conozcan o no hayan utilizado CTP, veedurías o cabildos. La unidad de observación es la persona, no la JAC. Se distinguirá municipio de experiencia, zona, rol y período de vinculación. Una persona con experiencia en ambos municipios responderá por un municipio de referencia previamente definido, evitando duplicación.
 
 Se excluirán quienes no cumplan elegibilidad, no consientan o presenten respuestas duplicadas comprobadas. La falta de conocimiento de mecanismos no es motivo de exclusión. Se conservarán respuestas parciales interpretables con denominadores por pregunta.
 

@@ -18,7 +18,7 @@ El título y la pregunta incluyen formulación e implementación, mientras el nu
 
 Las unidades institucionales son los CTP, las veedurías ciudadanas y los cabildos abiertos de ambos municipios. Las unidades documentales comprenden actuaciones y registros pertinentes, cuya naturaleza y denominadores se mantienen diferenciados. Los participantes constituyen fuentes de experiencia y valoración, no unidades institucionales equivalentes.
 
-El anteproyecto previó dieciséis entrevistas mediante selección intencional por criterio: cuatro funcionarios de planeación, cuatro representantes de CTP, cuatro líderes de organizaciones o veedurías y cuatro académicos o expertos. También previó dos grupos focales, uno por municipio, con ocho a diez participantes cada uno. Estos tamaños corresponden al diseño inicial y no se presentan como ejecución acreditada.
+El diseño testimonial original se conserva como antecedente histórico, sin nuevas convocatorias a perfiles institucionales o especializados. La nueva población y muestra se delimitan exclusivamente a comunales, por instrucción expresa del usuario.
 
 La nueva encuesta se dirigirá a integrantes adultos de juntas de acción comunal con experiencia territorial durante 2020–2024. Antes de establecer el tamaño de muestra se deberá identificar el universo elegible, las fuentes de contacto y la distribución municipal y territorial. La selección no probabilística razonada es una opción preliminar, sujeta a validación. No se presume representatividad estadística.
 
